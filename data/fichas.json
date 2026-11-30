@@ -21474,6 +21474,24 @@
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
   },
   {
+    "nombre_completo": "RABANNE - One Millon Lucky | EDT",
+    "marca": "RABANNE",
+    "notas_salida": "pomelo, bergamota, notas ozonicas",
+    "notas_corazon": "ciruela, flor de azahar del naranjo, jazmin",
+    "notas_fondo": "avellana, miel, cedro, cachemira, amberwood, pachuli, vetiver, musgo de roble",
+    "generada": true,
+    "familia_olfativa": "Amaderado, Dulce, Nueces, Amielado, Afrutados, Cítrico, Ámbar, Ozonico, Floral blanco, Floral",
+    "momento_dia": "Tarde / Noche",
+    "estacion": "Otoño / Invierno",
+    "clima": "Templado / Fresco / Frío",
+    "ocasion": "Salidas nocturnas, citas y ocasiones donde buscás acaparar cumplidos.",
+    "duracion": "Prolongada (7h a 9h)",
+    "estela": "Intensa",
+    "proyeccion": "Alta",
+    "descripcion": "Un perfume dulce y envolvente, con pomelo, ciruela y avellana. Deja una estela golosa y adictiva que invita a acercarse.",
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+  },
+  {
     "nombre_completo": "CAROLINA HERRERA - 212 Men Nyc | EDT",
     "marca": "CAROLINA HERRERA",
     "notas_salida": "notas verdes, pomelo, bergamota, lavanda, petit grain, jengibre, salvia, especias",
@@ -21490,6 +21508,23 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con notas verdes, violeta y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+  },
+  {
+    "nombre_completo": "MAISON ALHAMBRA - So Candid pour homme | EDP",
+    "marca": "MAISON ALHAMBRA",
+    "notas_salida": "mandarina, esclarea",
+    "notas_fondo": "haba tonka, caramelo, vetiver",
+    "generada": true,
+    "familia_olfativa": "Aromático, Caramelo, Dulce, Cítrico, Avainillado, Especiado suave",
+    "momento_dia": "Tarde / Noche",
+    "estacion": "Otoño / Invierno",
+    "clima": "Templado / Fresco / Frío",
+    "ocasion": "Salidas nocturnas, citas y ocasiones donde buscás acaparar cumplidos.",
+    "duracion": "Prolongada (7h a 9h)",
+    "estela": "Intensa",
+    "proyeccion": "Alta",
+    "descripcion": "Un perfume dulce y envolvente, con mandarina, haba tonka y esclarea. Deja una estela golosa y adictiva que invita a acercarse.",
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
   },
   {
     "nombre_completo": "FRENCH AVENUE - Irida | EDP",
