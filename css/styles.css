@@ -113,7 +113,7 @@ body[data-theme="dark"] .hero-bg{background-image:url(../img/hero-dark-desktop.w
     linear-gradient(to bottom,transparent 0%,transparent 45%,var(--ow) 100%);
 }
 body[data-theme="light"] .hero-band::after{height:90px}
-body[data-theme="dark"] .hero-band::after{height:160px;background:linear-gradient(to bottom,transparent 0%,rgba(22,15,10,.55) 55%,#160f0a 100%)}
+body[data-theme="dark"] .hero-band::after{height:160px;background:linear-gradient(to bottom,transparent 0%,transparent 45%,var(--ow) 100%)}
 .hero-caption{display:flex;flex-direction:column;align-items:center;text-align:center;background:var(--ow);padding:clamp(8px,1vw,16px) 20px clamp(20px,2.6vw,44px);transition:background var(--t) var(--e)}
 .hero-caption-name{font-family:var(--fd);font-size:clamp(30px,3.4vw,58px);font-weight:600;letter-spacing:.13em;text-transform:uppercase;line-height:1.1;color:#9f752c}
 .hero-caption-line{width:min(540px,35vw);height:1px;margin:clamp(6px,.7vw,12px) 0 clamp(8px,.9vw,14px);background:linear-gradient(to right,transparent,#ab8438 15%,#ab8438 85%,transparent)}
