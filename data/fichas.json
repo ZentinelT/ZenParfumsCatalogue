@@ -21129,9 +21129,9 @@
   {
     "nombre_completo": "ARMANI - Acqua di Gio Profondo | EDP",
     "marca": "ARMANI",
-    "notas_salida": "notas marinas, aquozone, bergamota, mandarina",
-    "notas_corazon": "romero, lavanda, cipres, resina",
-    "notas_fondo": "notas minerales, almizcle, pachuli, ambar",
+    "notas_salida": "notas marinas, bergamota, mandarina, romero, lavanda, aquozone",
+    "notas_corazon": "cipres",
+    "notas_fondo": "resina, almizcle, pachuli, ambar, notas minerales",
     "generada": true,
     "familia_olfativa": "Marino, Aromático, Cítrico, Fesco especiado, Fresco, Amaderado, Mineral, Salado",
     "momento_dia": "Día / Tarde",
@@ -21141,7 +21141,7 @@
     "duracion": "Moderada (5h a 7h)",
     "estela": "Moderada",
     "proyeccion": "Media",
-    "descripcion": "Un perfume fresco y luminoso, con notas marinas, romero y notas minerales. Deja una estela limpia, fácil de llevar todos los días.",
+    "descripcion": "Un perfume fresco y luminoso, con notas marinas, cipres y resina. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
   },
   {
