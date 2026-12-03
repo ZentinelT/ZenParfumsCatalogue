@@ -502,13 +502,13 @@
     "b": "ARMAF",
     "n": "ARMAF - Club De Nuit Bling | EDP",
     "s": "75ml",
-    "p": 100500,
+    "p": 95300,
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2020_vvj6vu.jpg",
     "nt": "Salida: Cítricos · Corazón: Prisma Floral, Polvo de Estrellas · Fondo: Maderas Aterciopeladas, Vainilla",
-    "p1": "$100.500"
+    "p1": "$95.300"
   },
   {
     "id": 2021,
@@ -541,13 +541,13 @@
     "b": "ARMAF",
     "n": "ARMAF - Club De Nuit Intense | EDT",
     "s": "105ml",
-    "p": 86800,
+    "p": 86600,
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2023_xm1ghs.jpg",
     "nt": "Salida: Limón, grosella negra, manzana, piña, bergamota · Corazón: Abedul, jazmín, rosa · Fondo: Almizcle, ámbar gris, vainilla, pachulí",
-    "p1": "$86.800"
+    "p1": "$86.600"
   },
   {
     "id": 2024,
@@ -4952,13 +4952,13 @@
     "b": "ARMAF",
     "n": "ARMAF - Club De Nuit Intense Men | Extrait De Parfum",
     "s": "70ml",
-    "p": 105800,
+    "p": 100500,
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_1776986674817_csl0ej.jpg",
     "nt": "Salida: Limón, grosella negra, manzana, piña, bergamota · Corazón: Abedul, jazmín, rosa · Fondo: Almizcle, ámbar gris, vainilla, pachulí",
-    "p1": "$105.800"
+    "p1": "$100.500"
   },
   {
     "id": 2366,
@@ -5332,7 +5332,7 @@
     "p": 87800,
     "c": "arabes",
     "g": "unisex",
-    "st": "ok",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_1782412136174_aidety.jpg",
     "nt": "Salida Nuez Moscada, Manzana, Bergamota Notas de Corazón: Canela, Madera Seca, Azafrán Notas de Fondo: Vainilla, Haba Tonka, Benjuí, Almizcle",
     "p1": "$87.800"
@@ -5342,13 +5342,13 @@
     "b": "AL WATANIAH",
     "n": "AL WATANIAH - Sandal Oud | EDP",
     "s": "100ml",
-    "p": 56800,
+    "p": 55900,
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2399_8lbd14.jpg",
     "nt": "Corazón Canela, Madera Seca, Azafrán Notas de fondo: Vainilla, Haba Tonka, Benjuí, Almizcle",
-    "p1": "$56.800"
+    "p1": "$55.900"
   },
   {
     "id": 2400,
@@ -5693,13 +5693,13 @@
     "b": "MAISON ALHAMBRA",
     "n": "MAISON ALHAMBRA - Your Touch For Women | EDP",
     "s": "100ml",
-    "p": 65500,
+    "p": 62000,
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2427_fwkv3i.jpg",
     "nt": "Salida: frambuesa, limon, naranja · Corazón: rosa · Fondo: vainilla, amberwood, almizcle",
-    "p1": "$65.500"
+    "p1": "$62.000"
   },
   {
     "id": 2428,
@@ -5836,13 +5836,13 @@
     "b": "MAISON ALHAMBRA",
     "n": "MAISON ALHAMBRA - Imperium | EDP",
     "s": "100ml",
-    "p": 62400,
+    "p": 60300,
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2438_9n21nr.jpg",
     "nt": "Salida toronja, bergamota, limon, tomillo, galbano Notas de corazón: vetiver, bayas de enebro, Grosella Negra, manzana, pimienta rosa, cedro, cipriol, rosa, jazmin Notas de fondo: ambar gris, cuero, vainilla, benjui, ladano",
-    "p1": "$62.400"
+    "p1": "$60.300"
   },
   {
     "id": 2439,
@@ -7215,7 +7215,7 @@
     "p": 91800,
     "c": "arabes",
     "g": "hombre",
-    "st": "low",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2549_9urvmu.jpg",
     "nt": "Salida manzana verde, pomelo, jengibre, aldehido Notas de corazón: geranio, lavanda, salvia Notas de fondo: incienso de olibano, haba tonka, pachuli, cedro",
     "p1": "$91.800"
@@ -7439,13 +7439,13 @@
     "b": "ARMAF",
     "n": "ARMAF - Club De Nuit Intense Woman Black | EDP",
     "s": "105ml",
-    "p": 83400,
+    "p": 78200,
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2567_bbww62.jpg",
     "nt": "Salida: rosa, azafran, geranio · Corazón: nuez moscada, violeta, pimienta, alcaravea · Fondo: pachuli, ambar, vainilla, oud",
-    "p1": "$83.400"
+    "p1": "$78.200"
   },
   {
     "id": 2568,
@@ -7466,13 +7466,13 @@
     "b": "RASASI",
     "n": "RASASI - Hawas Chrome | EDP",
     "s": "100ml",
-    "p": 109000,
+    "p": 97800,
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2569_ru8xfl.jpg",
     "nt": "Salida durazno, frutas amarillas, naranja Notas de corazón: frutas, maracuya, mango, agua Notas de fondo: almizcle, ambar, vainilla",
-    "p1": "$109.000"
+    "p1": "$97.800"
   },
   {
     "id": 2570,
@@ -7877,7 +7877,7 @@
     "p": 139200,
     "c": "arabes",
     "g": "unisex",
-    "st": "out",
+    "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2601_r48w1o.jpg",
     "nt": "Salida frambuesa, menta, manzana, bergamota, maracuya Notas de corazón: menta, te, lavanda, salvia Notas de fondo: almizcle, cedro",
     "p1": "$139.200"
@@ -7944,7 +7944,7 @@
     "p": 263000,
     "c": "internacional",
     "g": "mujer",
-    "st": "ok",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2622_uaihtj.jpg",
     "nt": "Salida pitahaya, piña, mandarina Notas de corazón: frangipani, peonia roja, flor de azahar del naranjo, jazmin, rosyfolia, pomarose Notas de fondo: vainilla, pachuli, ambrofix, haba tonka",
     "p1": "$263.000"
@@ -8051,26 +8051,26 @@
     "b": "ARMAF",
     "n": "ARMAF - Club De Nuit Elite | EDP",
     "s": "100ml",
-    "p": 117900,
+    "p": 107500,
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2633_t8jght.jpg",
     "nt": "Salida: pimienta, te verde, bergamota, manzana, pimienta rosa · Corazón: rosa, grosellas negras, geranio, · Fondo: vetiver, almizcle, cedro, ambar, cachemira",
-    "p1": "$117.900"
+    "p1": "$107.500"
   },
   {
     "id": 2634,
     "b": "ARMAF",
     "n": "ARMAF - Club De Nuit Intense Overdose | Extrait De Parfum",
     "s": "105ml",
-    "p": 131300,
+    "p": 125100,
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2634_u04edz.jpg",
     "nt": "Salida: piña, bergamota, naranja, cristal azul · Corazón: musgo, vainilla, ciruela · Fondo: pachuli, ambar, haba tonka, polvo blanco",
-    "p1": "$131.300"
+    "p1": "$125.100"
   },
   {
     "id": 2636,
@@ -8116,13 +8116,13 @@
     "b": "ARMAF",
     "n": "ARMAF - Checkmate King | EDP",
     "s": "100ml",
-    "p": 100600,
+    "p": 91800,
     "c": "arabes",
     "g": "hombre",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2639_8ibibs.jpg",
     "nt": "Salida: ciruela mirabel, notas afrutadas Notas de corazón: acorde goloso, castaña, especias Notas de fondo: sandalo, ambar, notas atalcadas, notas balsamicas",
-    "p1": "$100.600"
+    "p1": "$91.800"
   },
   {
     "id": 2640,
@@ -8686,6 +8686,110 @@
     "p1": "$82.000"
   },
   {
+    "id": 2684,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Ana Abiyedh Scarlet | EDP",
+    "s": "60ml",
+    "p": 53000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://http2.mlstatic.com/D_Q_NP_634416-MLA96422254067_102025-F.webp",
+    "nt": "Salida: pimienta rosa, cereza negra, rosa blanca · Corazón: nuez moscada, peonia · Fondo: haba tonka, pachuli, vainilla, caramelo, azucar",
+    "p1": "$53.000"
+  },
+  {
+    "id": 2686,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Maahir Gold | EDP",
+    "s": "100ml",
+    "p": 70000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://http2.mlstatic.com/D_Q_NP_908709-MLA120155387822_112026-F.webp",
+    "nt": "Salida: bergamota, bayas rojas · Corazón: durazno, jazmin, peonia, azucena roja · Fondo: sandalo, vainilla, almizcle",
+    "p1": "$70.000"
+  },
+  {
+    "id": 2687,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Al Noble Safeer | EDP",
+    "s": "100ml",
+    "p": 70000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://http2.mlstatic.com/D_Q_NP_666289-MLA89667600962_082025-F.webp",
+    "nt": "Salida: pomelo, bergamota, jengibre · Corazón: pimienta, jazmin, heliotropo, gaiac · Fondo: caramelo, almizcle, ambar gris, cachemira, cipriol",
+    "p1": "$70.000"
+  },
+  {
+    "id": 2688,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Atlas Canyon | EDP",
+    "s": "55ml",
+    "p": 83000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://http2.mlstatic.com/D_Q_NP_732481-MLA118255579497_092026-F.webp",
+    "nt": "Salida: bergamota, limon, jengibre, notas marinas · Corazón: lirio de los valles · Fondo: almizcle, ambroxan, pachuli, musgo de roble",
+    "p1": "$83.000"
+  },
+  {
+    "id": 2689,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Awraq Al Oud | EDP",
+    "s": "100ml",
+    "p": 56000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://http2.mlstatic.com/D_Q_NP_648502-MLA83795886187_042025-F.webp",
+    "nt": "Corazón: nuez moscada, canela, rosa · Fondo: oud, ambar, oud, sandalo, vainilla",
+    "p1": "$56.000"
+  },
+  {
+    "id": 2690,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Ayaam For Women | EDP",
+    "s": "100ml",
+    "p": 58000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://cdn.atacadoconnect.com/produtos/1269895/perfume-lattafa-ayaam-eau-de-parfum-feminino-100ml-1269895-89991.webp",
+    "nt": "Salida: jengibre, cardamomo · Corazón: pimienta, gardenia, flor de azahar, peonia · Fondo: coco, sandalo, ambar, almizcle",
+    "p1": "$58.000"
+  },
+  {
+    "id": 2691,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Ishq al Shuyukh Silver | EDP",
+    "s": "100ml",
+    "p": 75000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://http2.mlstatic.com/D_Q_NP_641712-MLA122088517029_112026-F.webp",
+    "nt": "Salida: limon, bergamota, piña · Corazón: pimienta negra · Fondo: vainilla, amberwood, cedro, pachuli",
+    "p1": "$75.000"
+  },
+  {
+    "id": 2692,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Khamrah Waha | EDP",
+    "s": "100ml",
+    "p": 87000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://http2.mlstatic.com/D_Q_NP_628039-MLA113157284995_062026-F.webp",
+    "nt": "Salida: bergamota, jengibre, salvia, yuzu, enebro, pepino · Corazón: iris, sal de mar · Fondo: vainilla, haba tonka, almizcle, ambrofix, akigalawood",
+    "p1": "$87.000"
+  },
+  {
     "id": 2695,
     "b": "EMPER",
     "n": "EMPER - Legend Elixir | EDP",
@@ -8722,6 +8826,45 @@
     "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2701_uda86q.webp",
     "nt": "Salida: mandarina, frutos rojos, frutas confitadas, lichi · Corazón: fresa, frambuesa, jazmin, rosa, peonia, flores blancas · Fondo: malvavisco, vainilla, almizcle, notas amaderadas, ambar",
+    "p1": "$63.000"
+  },
+  {
+    "id": 2702,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Jouri | EDP",
+    "s": "100ml",
+    "p": 79000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://http2.mlstatic.com/D_Q_NP_761742-MLA116777909834_092026-F.webp",
+    "nt": "Salida: naranja, pitahaya, cereza · Corazón: peonia, frambuesa, frangipani, nenufar · Fondo: vainilla, pachuli, haba tonka",
+    "p1": "$79.000"
+  },
+  {
+    "id": 2703,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Fahad | EDP",
+    "s": "80ml",
+    "p": 94000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://http2.mlstatic.com/D_Q_NP_797890-MLA116827045566_092026-F.webp",
+    "nt": "Salida: mandarina, lavanda, pimienta negra, piña · Corazón: flor de azahar del naranjo, abrotano · Fondo: pachuli, cedro, ambroxan, incienso",
+    "p1": "$94.000"
+  },
+  {
+    "id": 2705,
+    "b": "LATTAFA",
+    "n": "LATTAFA - Bayaan | EDP",
+    "s": "100ml",
+    "p": 63000,
+    "c": "arabes",
+    "g": "unisex",
+    "st": "out",
+    "i": "https://http2.mlstatic.com/D_Q_NP_855808-MLA92560808888_092025-F.webp",
+    "nt": "Salida: pimienta rosa, cardamomo, lichi, casis · Corazón: rosa · Fondo: praline, oud, musgo, vainilla",
     "p1": "$63.000"
   },
   {
