@@ -188,13 +188,13 @@
     "b": "AL HARAMAIN",
     "n": "AL HARAMAIN - Amber Oud Aqua Dubai | Extrait De Parfum",
     "s": "100ml",
-    "p": 121500,
+    "p": 121700,
     "c": "arabes",
     "g": "unisex",
     "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_1996_mp7xbx.jpg",
     "nt": "Salida Bergamota, Notas verdes, Mandarina Notas de corazón: Ámbar, Melon, Grosella negra, Piña Notas de fondo: Petitgrain, Almizcle, Galbano, Vainilla",
-    "p1": "$121.500"
+    "p1": "$121.700"
   },
   {
     "id": 1997,
@@ -970,13 +970,13 @@
     "b": "ASDAAF",
     "n": "ASDAAF - Ameer Al Arab Black | EDP",
     "s": "100ml",
-    "p": 57700,
+    "p": 59000,
     "c": "arabes",
     "g": "hombre",
     "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2056_o66q9g.jpg",
     "nt": "Salida Jazmín, Madreselva Notas de corazón: Lavanda, Pimienta, Azafrán Notas de fondo: Cardamomo, Albahaca, Menta",
-    "p1": "$57.700"
+    "p1": "$59.000"
   },
   {
     "id": 2057,
@@ -1087,13 +1087,13 @@
     "b": "FRENCH AVENUE",
     "n": "FRENCH AVENUE - Aether | Extrait De Parfum",
     "s": "100ml",
-    "p": 105800,
+    "p": 94000,
     "c": "arabes",
     "g": "unisex",
     "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2065_3z6not.jpg",
     "nt": "Salida: Manzana verde, bergamota, mandarina · Corazón: Cedro, petitgrain, cachemira, violeta · Fondo: Almizcle, musgo de roble, Amberwood",
-    "p1": "$105.800"
+    "p1": "$94.000"
   },
   {
     "id": 2066,
@@ -3288,13 +3288,13 @@
     "b": "RAYHAAN",
     "n": "RAYHAAN - Cadiz | EDP",
     "s": "100ml",
-    "p": 81300,
+    "p": 75000,
     "c": "arabes",
     "g": "unisex",
     "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2234_w4mf0h.jpg",
     "nt": "Salida: Cítricos · Corazón: Lavanda · Fondo: Cedro, almizcle",
-    "p1": "$81.300"
+    "p1": "$75.000"
   },
   {
     "id": 2235,
@@ -5953,13 +5953,13 @@
     "b": "RASASI",
     "n": "RASASI - Hawas Diva | EDP",
     "s": "100ml",
-    "p": 105300,
+    "p": 99000,
     "c": "arabes",
     "g": "mujer",
     "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2447_fv6d1d.jpg",
     "nt": "Salida furtas rojas, ruibarbo, lichi Notas de corazón: rosa, incienso, cedro Notas de fondo: vainilla, almizcle, ambar gris",
-    "p1": "$105.300"
+    "p1": "$99.000"
   },
   {
     "id": 2448,
@@ -6072,13 +6072,13 @@
     "b": "LATTAFA",
     "n": "LATTAFA - Musamam Black Intense | EDP",
     "s": "100ml",
-    "p": 111900,
+    "p": 101000,
     "c": "arabes",
     "g": "hombre",
     "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2457_gwhwrt.jpg",
     "nt": "Salida lavanda, nuez moscada, salvia, bergamota Notas de corazón: cedro, geranio, rosyfolia, mahonial Notas de fondo: cocoapulse, haba tonka, arce, ambrofix, pachuli",
-    "p1": "$111.900"
+    "p1": "$101.000"
   },
   {
     "id": 2458,
@@ -6512,13 +6512,13 @@
     "b": "LATTAFA",
     "n": "LATTAFA - Pride Art Of Wood | EDP",
     "s": "100ml",
-    "p": 0,
+    "p": 77000,
     "c": "arabes",
     "g": "hombre",
     "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2494_1gho4b.jpg",
     "nt": "Salida toronja, bergamota, pimienta rosa Notas de corazón: cedro, pachuli, rosa Notas de fondo: vainilla, vetiver, musgo de roble",
-    "p1": "—"
+    "p1": "$77.000"
   },
   {
     "id": 2495,
@@ -6779,13 +6779,13 @@
     "b": "LATTAFA",
     "n": "LATTAFA - Raghba Men | EDP",
     "s": "100ml",
-    "p": 56800,
+    "p": 53000,
     "c": "arabes",
     "g": "hombre",
     "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2515_07j433.jpg",
     "nt": "Salida cedron, iris, limon Notas de corazón: hojas de violeta Notas de fondo: sandalo, ambar gris, cedro, cuero",
-    "p1": "$56.800"
+    "p1": "$53.000"
   },
   {
     "id": 2516,
@@ -7202,7 +7202,7 @@
     "p": 56000,
     "c": "arabes",
     "g": "hombre",
-    "st": "ok",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2548_sy0zmv.jpg",
     "nt": "Salida azafran, bergamota, geranio Notas de corazón: cuero, rosa, lirio de los valles Notas de fondo: almizcle, maderas, oud",
     "p1": "$56.000"
@@ -7413,13 +7413,13 @@
     "b": "ARMAF",
     "n": "ARMAF - Club De Nuit Precieux Iv | Extrait De Parfum",
     "s": "55ml",
-    "p": 123800,
+    "p": 129000,
     "c": "arabes",
     "g": "unisex",
     "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2565_ffwc1n.jpg",
     "nt": "Salida: sal de mar, bergamota, manzana · Corazón: ylang-ylang, bayas rojas, azucena blanca, jazmin · Fondo: crema batida, vainilla, almizcle, haba tonka, pachuli",
-    "p1": "$123.800"
+    "p1": "$129.000"
   },
   {
     "id": 2566,
