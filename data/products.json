@@ -1425,13 +1425,13 @@
     "b": "LATTAFA",
     "n": "LATTAFA - Afeef | EDP",
     "s": "100ml",
-    "p": 157900,
+    "p": 152600,
     "c": "arabes",
     "g": "mujer",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2091_zh4fi9.jpg",
     "nt": "Salida durazno, pimienta rosa, bergamota Notas de corazón: nardos, jazmín, flor de azahar del naranjo Notas de fondo: praliné, sándalo, ámbar, pachulí",
-    "p1": "$157.900"
+    "p1": "$152.600"
   },
   {
     "id": 2092,
@@ -2794,13 +2794,13 @@
     "b": "MAISON ALHAMBRA",
     "n": "MAISON ALHAMBRA - Jean Lowe Fraiche | EDP",
     "s": "100ml",
-    "p": 69000,
+    "p": 65000,
     "c": "arabes",
     "g": "unisex",
     "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2196_8zb82r.jpg",
     "nt": "Salida: Cítricos, bergamota, limón · Corazón: Notas acuáticas, notas florales · Fondo: Oud, sándalo, almizcle",
-    "p1": "$69.000"
+    "p1": "$65.000"
   },
   {
     "id": 2197,
@@ -4019,7 +4019,7 @@
     "p": 170000,
     "c": "internacional",
     "g": "hombre",
-    "st": "low",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2291_9azc56.jpg",
     "nt": "Salida Baya de Enebro, jengibre Notas de corazón: Salvia, cardamomo Notas de fondo: Vetiver, gaiac",
     "p1": "$170.000"
@@ -4162,7 +4162,7 @@
     "p": 81300,
     "c": "internacional",
     "g": "unisex",
-    "st": "ok",
+    "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2302_pm7zmi.jpg",
     "nt": "Salida: Limón, notas verdes, bergamota, mandarina, piña, cardamomo, papaya · Corazón: Cardamomo, pimienta, albahaca, osmanthus · Fondo: Tabaco, ámbar, pachulí, Maderas, almizcle",
     "p1": "$81.300"
@@ -4500,7 +4500,7 @@
     "p": 115200,
     "c": "internacional",
     "g": "hombre",
-    "st": "low",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2328_wpv51q.jpg",
     "nt": "Salida Yuzu, bergamota, naranja, mandarina · Corazón Nuez moscada, flor de loto, cardamomo, canela, azafran Notas de fondo: Incienso, papiro de Egipto, ámbar gris, benjuí, ámbar",
     "p1": "$115.200"
@@ -6341,13 +6341,13 @@
     "b": "ARMAF",
     "n": "ARMAF - Odyssey Mandarin Sky Vintage | EDP",
     "s": "100ml",
-    "p": 102300,
+    "p": 84800,
     "c": "arabes",
     "g": "hombre",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2481_i5ateo.jpg",
     "nt": "Salida Mandarina, naranja, azafran, salvia Notas de Corazón: caramelo, haba tonka, cempasuchil Notas de Fondo: ambroxan, cedro, vetiver",
-    "p1": "$102.300"
+    "p1": "$84.800"
   },
   {
     "id": 2482,
@@ -7767,14 +7767,14 @@
   {
     "id": 2593,
     "b": "BHARARA",
-    "n": "BHARARA - Rome Extradose Puor Femme | EDP",
+    "n": "BHARARA - Rome Extradose Pour Femme | EDP",
     "s": "100ml",
     "p": 94000,
     "c": "arabes",
-    "g": "mujer",
+    "g": "unisex",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2593_f6gw91.jpg",
-    "nt": "Salida bergamota, limon, grosellas negras Notas de corazón: coco, ciruela, jazmin, rosa Notas de fondo: vainilla, benjui, haba tonka, sandalo",
+    "nt": "Salida: bergamota, limon, grosellas negras · Corazón: coco, ciruela, jazmin, rosa · Fondo: vainilla, benjui, haba tonka, sandalo",
     "p1": "$94.000"
   },
   {
@@ -8603,7 +8603,7 @@
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
-    "i": "https://http2.mlstatic.com/D_Q_NP_737491-MLA123382512815_122026-F.webp",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2677_sjbr52.webp",
     "nt": "Salida: bergamota, pera, mandarina · Corazón: jazmin, peonia, flor de azahar · Fondo: almizcle blanco, vainilla, notas amaderadas",
     "p1": "$69.000"
   },
@@ -9084,7 +9084,7 @@
     "c": "arabes",
     "g": "unisex",
     "st": "out",
-    "i": "https://http2.mlstatic.com/D_Q_NP_890860-MLA106921684377_022026-F.webp",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2715_mgfkfm.webp",
     "nt": "Salida: pomelo, pimienta rosa, jengibre, ralladura de limon · Corazón: esclarea · Fondo: cedro, ambar, sandalo, resina, ladano",
     "p1": "$83.000"
   },
@@ -9097,7 +9097,7 @@
     "c": "arabes",
     "g": "unisex",
     "st": "out",
-    "i": "https://http2.mlstatic.com/D_Q_NP_912432-MLA107344590849_022026-F.webp",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2716_1ue45k.webp",
     "nt": "Salida: pimienta rosa, toffee · Corazón: nuez moscada, flor de azahar del naranjo, raiz de lirio, canela, esclarea · Fondo: caramelo, cachemira, praline, vainilla, ambar, ambroxan",
     "p1": "$83.000"
   },
@@ -9110,7 +9110,7 @@
     "c": "arabes",
     "g": "unisex",
     "st": "out",
-    "i": "https://http2.mlstatic.com/D_Q_NP_609215-MLA114015084319_072026-F.webp",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2717_j20m6q.webp",
     "nt": "Salida: jengibre, limon, bergamota · Corazón: flor de azahar del naranjo, rosa, nardos · Fondo: almizcle, vainilla, amberwood, clearwood",
     "p1": "$58.500"
   },
@@ -9123,7 +9123,7 @@
     "c": "arabes",
     "g": "unisex",
     "st": "out",
-    "i": "https://http2.mlstatic.com/D_Q_NP_784453-MLA119651023922_112026-F.webp",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2718_o5b6bk.webp",
     "nt": "Salida: lavanda, cardamomo, bergamota, artemisa · Corazón: nuez moscada, violeta, piña, manzanilla · Fondo: coco, vainilla, cedro, ambar gris, cipres",
     "p1": "$90.000"
   },
@@ -9136,7 +9136,7 @@
     "c": "arabes",
     "g": "unisex",
     "st": "out",
-    "i": "https://http2.mlstatic.com/D_Q_NP_734148-CBT117524360348_102026-F.webp",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2719_tee9vw.webp",
     "nt": "Salida: notas verdes · Corazón: nardos, higo, especias · Fondo: sandalo, notas atalcadas",
     "p1": "$92.000"
   },
@@ -9149,7 +9149,7 @@
     "c": "arabes",
     "g": "unisex",
     "st": "out",
-    "i": "https://acdn-us.mitiendanube.com/stores/003/226/824/products/copia-de-6295199801116-2026-07-14t223233-805-bf583e0df4aa17ffc417840791594708-640-0.webp",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2720_0maboc.webp",
     "nt": "Salida: pera, naranja, bergamota, grosellas negras, citricos · Corazón: flor de azahar del naranjo, flores blancas, lirio de los valles, heliotropo · Fondo: ambar, ambar gris, vainilla, caramelo, almizcle",
     "p1": "$99.000"
   },
@@ -9162,7 +9162,7 @@
     "c": "arabes",
     "g": "unisex",
     "st": "out",
-    "i": "https://http2.mlstatic.com/D_Q_NP_692466-MLA120084834131_102026-F.webp",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2722_ljelhp.webp",
     "nt": "Salida: bergamota, pimienta rosa, notas acuaticas, esclarea · Corazón: flor de azahar del naranjo, leche de coco · Fondo: caramelo, almizcle, vainilla, ambar, pachuli",
     "p1": "$80.000"
   }
