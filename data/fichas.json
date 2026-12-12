@@ -19667,6 +19667,24 @@
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
   },
   {
+    "nombre_completo": "MAISON ALHAMBRA - Intrude | EDP",
+    "marca": "MAISON ALHAMBRA",
+    "notas_salida": "Pera, Bergamota",
+    "notas_corazon": "nardos, flor de azahar del naranjo, jazmin sambac",
+    "notas_fondo": "Pachulí, Ambroxan, Vainilla, Vetiver",
+    "generada": true,
+    "familia_olfativa": "Floral blanco, Nardos, Cítrico, Amaderado, Dulce, Pachulí, Afrutados, Ámbar, Terrosos, Animálico",
+    "momento_dia": "Día / Tarde / Noche",
+    "estacion": "Primavera / Otoño",
+    "clima": "Cálido / Templado / Fresco",
+    "ocasion": "Uso diario, trabajo, citas y eventos de día o de noche.",
+    "duracion": "Moderada (6h a 8h)",
+    "estela": "Moderada",
+    "proyeccion": "Media",
+    "descripcion": "Un perfume floral y elegante, con pera, nardos y pachulí. Deja una estela delicada y versátil para cualquier momento.",
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+  },
+  {
     "nombre_completo": "MAISON ALHAMBRA - Philos Centro | EDP",
     "marca": "MAISON ALHAMBRA",
     "notas_salida": "Pomelo, jengibre, bergamota",
@@ -22119,8 +22137,8 @@
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
   },
   {
-    "nombre_completo": "RABANNE - One Millon Lucky | EDT",
-    "marca": "RABANNE",
+    "nombre_completo": "PACO RABANNE - One Millon Lucky | EDT",
+    "marca": "PACO RABANNE",
     "notas_salida": "pomelo, bergamota, notas ozonicas",
     "notas_corazon": "ciruela, flor de azahar del naranjo, jazmin",
     "notas_fondo": "avellana, miel, cedro, cachemira, amberwood, pachuli, vetiver, musgo de roble",
@@ -22665,8 +22683,8 @@
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
   },
   {
-    "nombre_completo": "Givenchy L'Interdit | EDP",
-    "marca": "",
+    "nombre_completo": "GIVENCHY - L'Interdit | EDP",
+    "marca": "GIVENCHY",
     "notas_salida": "pera, bergamota",
     "notas_corazon": "nardos, flor de azahar del naranjo, jazmin sambac",
     "notas_fondo": "pachuli, vainilla, ambroxan, vetiver",
@@ -22986,5 +23004,59 @@
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pera, iris y praline. Deja una estela golosa y adictiva que invita a acercarse.",
     "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+  },
+  {
+    "nombre_completo": "MAISON ASRAR - Oh Honey | EDP",
+    "marca": "MAISON ASRAR",
+    "notas_salida": "manzana, grosellas negras, citricos, especias",
+    "notas_corazon": "flores blancas",
+    "notas_fondo": "miel, cedro, sandalo, vainilla, orcanox",
+    "generada": true,
+    "familia_olfativa": "Amielado, Afrutados, Amaderado, Fresco, Dulce, Floral blanco, Cítrico, Floral, Verde, Cálido especiado",
+    "momento_dia": "Tarde / Noche",
+    "estacion": "Otoño / Invierno",
+    "clima": "Templado / Fresco / Frío",
+    "ocasion": "Salidas nocturnas, citas y ocasiones donde buscás acaparar cumplidos.",
+    "duracion": "Prolongada (7h a 9h)",
+    "estela": "Intensa",
+    "proyeccion": "Alta",
+    "descripcion": "Un perfume dulce y envolvente, con manzana, flores blancas y miel. Deja una estela golosa y adictiva que invita a acercarse.",
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+  },
+  {
+    "nombre_completo": "MAISON ALHAMBRA - Rose Seduction Vip Femme | EDP",
+    "marca": "MAISON ALHAMBRA",
+    "notas_salida": "pimienta rosa, champagne rose",
+    "notas_corazon": "rosa, flor del duraznero",
+    "notas_fondo": "notas amaderadas, almizcle blanco",
+    "generada": true,
+    "familia_olfativa": "Rosa, Floral, Amaderado, Almizclado, Afrutados",
+    "momento_dia": "Día / Tarde / Noche",
+    "estacion": "Primavera / Otoño",
+    "clima": "Cálido / Templado / Fresco",
+    "ocasion": "Uso diario, trabajo, citas y eventos de día o de noche.",
+    "duracion": "Moderada (6h a 8h)",
+    "estela": "Moderada",
+    "proyeccion": "Media",
+    "descripcion": "Un perfume floral y elegante, con pimienta rosa, rosa y notas amaderadas. Deja una estela delicada y versátil para cualquier momento.",
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+  },
+  {
+    "nombre_completo": "NEW BRAND - Chic'n Glam Elixir | Elixir",
+    "marca": "NEW BRAND",
+    "notas_salida": "naranja, neroli, capuchina",
+    "notas_corazon": "durazno, rosa, datura",
+    "notas_fondo": "vainilla, ambar",
+    "generada": true,
+    "familia_olfativa": "Avainillado, Cítrico, Floral blanco, Ámbar, Floral, Atalcado, Dulce, Afrutados, Fresco, Rosas",
+    "momento_dia": "Día / Tarde / Noche",
+    "estacion": "Primavera / Otoño",
+    "clima": "Cálido / Templado / Fresco",
+    "ocasion": "Uso diario, trabajo, citas y eventos de día o de noche.",
+    "duracion": "Moderada (6h a 8h)",
+    "estela": "Moderada",
+    "proyeccion": "Media",
+    "descripcion": "Un perfume floral y elegante, con naranja, durazno y vainilla. Deja una estela delicada y versátil para cualquier momento.",
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
   }
 ]
