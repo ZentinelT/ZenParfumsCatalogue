@@ -23148,5 +23148,23 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con naranja, durazno y ambroxan. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+  },
+  {
+    "nombre_completo": "ARMAF - Club De Nuit Man | EDT",
+    "marca": "ARMAF",
+    "notas_salida": "mandarina, pomelo, menta, jengibre",
+    "notas_corazon": "canela, pimienta, clavos de olor",
+    "notas_fondo": "ambar, notas amaderadas, cuero, pachuli, notas especiadas",
+    "generada": true,
+    "familia_olfativa": "Cálido especiado, Fresco especiado, Cítrico, Ámbar, Canela, Amaderado",
+    "momento_dia": "Tarde / Noche",
+    "estacion": "Otoño / Invierno",
+    "clima": "Templado / Fresco / Frío",
+    "ocasion": "Eventos, salidas nocturnas y reuniones de alto nivel.",
+    "duracion": "Excepcional (8h a 12h)",
+    "estela": "Intensa",
+    "proyeccion": "Muy alta",
+    "descripcion": "Un perfume cálido y amaderado, con mandarina, canela y ambar. Deja una estela intensa y con carácter que perdura por horas.",
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
   }
 ]
