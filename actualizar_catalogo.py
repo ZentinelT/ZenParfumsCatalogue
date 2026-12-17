@@ -728,6 +728,37 @@ if fichas_generadas:
 # vacíos, no tocamos nada).
 fichas_salida = fichas_base + fichas_generadas
 
+# ---------- 6f. GÉNERO INVESTIGADO A MANO (fuente de verdad permanente) ----------
+# Para productos donde ni Belle ni las fichas (reales o generadas) traen un género
+# confiable, se investigó uno por uno en la web (Fragrantica, sitios de marca, etc.)
+# y quedó cargado a mano en data/genero_manual.json, clave = id de Belle. Este paso
+# se corre SIEMPRE, en cada corrida del cron, y pisa cualquier otro cálculo de género
+# para esos ids — así nunca se pierde ni se vuelve a calcular mal. Para agregar o
+# corregir un género, se edita ese archivo a mano; nunca lo reescribe este script.
+GENERO_TXT = {"hombre": "Masculino", "mujer": "Femenino", "unisex": "Unisex"}
+try:
+    with open("data/genero_manual.json", encoding="utf-8") as _gm:
+        genero_manual = json.load(_gm)
+except FileNotFoundError:
+    genero_manual = {}
+
+_fichas_por_nombre_salida = {f.get("nombre_completo"): f for f in fichas_salida if f.get("nombre_completo")}
+genero_manual_aplicados = 0
+for r in registros:
+    ov = genero_manual.get(str(r["id"]))
+    if not ov:
+        continue
+    g = ov.get("g")
+    if g not in GENERO_TXT:
+        continue
+    r["g"] = g
+    fi_ov = _fichas_por_nombre_salida.get(r.get("n"))
+    if fi_ov is not None:
+        fi_ov["genero"] = GENERO_TXT[g]
+    genero_manual_aplicados += 1
+if genero_manual_aplicados:
+    print(f"Géneros aplicados desde genero_manual.json: {genero_manual_aplicados}")
+
 # ---------- 7. ESCRIBIR LOS JSON DE DATOS ----------
 with open("data/products.json", "w", encoding="utf-8") as f:
     json.dump(registros, f, ensure_ascii=False, indent=2)

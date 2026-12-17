@@ -9309,7 +9309,8 @@
         "texto": "Creación original",
         "nombre": "Fragancia Original de Diseñador (Calvin Klein - Estados Unidos)"
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "VICTORIA SECRET - Body Splash - Pure Seduction | Mist",
@@ -14540,7 +14541,8 @@
         "texto": "El emblemático referente de la perfumería urbana y fresca, famoso por su innovadora combinación de notas cítricas y verdes con un fondo adictivo. Captura a la perfección ese ADN inconfundible de \"salida cítrica y hoja de tomate combinada con un corazón especiado-gourmand de cacao y un fondo limpio de almizcle\", ofreciendo una alternativa de lujo supremo",
         "nombre": "Composición Propia"
       }
-    ]
+    ],
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "CAROLINA HERRERA - 212 Black | Elixir",
@@ -17289,7 +17291,8 @@
         "nombre": "Scandal Jean Paul Gaultier",
         "imagen_url": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.45651.2x.avif"
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Veneno (Black) | EDP",
@@ -18425,7 +18428,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cítricos, prisma floral y maderas aterciopeladas. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Iconic Blue | EDP",
@@ -18443,7 +18447,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con pomelo, jengibre y sándalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Imperiale | EDP",
@@ -18461,7 +18466,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con lichi, rosa y vainilla. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Intense | EDT",
@@ -18479,7 +18485,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con limón, abedul y almizcle. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Lionheart Men | EDP",
@@ -18497,7 +18504,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con menta, vainilla y miel. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Lionheart Woman | EDP",
@@ -18515,7 +18523,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con vainilla, jengibre y lavanda. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Oud | Parfum",
@@ -18533,7 +18542,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con durazno, cachemira y almizcle. Deja una estela prolija y sensual, muy pegada a la piel.",
-    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes."
+    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Sillage | EDP",
@@ -18551,7 +18561,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, rosa y ambroxan. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Urban | Elixir",
@@ -18569,7 +18580,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, nuez moscada y cedro. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Woman | EDP",
@@ -18587,7 +18599,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con naranja, rosa y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Odyssey Eau de Montagne | EDP",
@@ -18605,7 +18618,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con almendra, flores blancas y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMAF - Odyssey Femme Black | EDP",
@@ -18623,7 +18637,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con ciruela, lirio de los valles y cacao. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Odyssey Femme White | EDP",
@@ -18641,7 +18656,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con notas verdes, madreselva y vainilla. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Tag Donna Di Terra Women | EDP",
@@ -18659,7 +18675,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con pimienta rosa, rosa y pachulí. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Tag Him Uomo Nero | EDP",
@@ -18677,7 +18694,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, lirio de los valles y pachulí. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "BHARARA - Doble Bleu | EDP",
@@ -18695,7 +18713,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con limón, jazmín y trozos de madera a la deriva. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Aether | Extrait De Parfum",
@@ -18713,7 +18732,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con manzana verde, cedro y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Atlantis | Extrait De Parfum",
@@ -18731,7 +18751,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con notas de corazón: sandía, sandía y amberwood. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Azzure Aoud | EDP",
@@ -18749,7 +18770,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con maracuyá, oud y cuero. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Chaos | Extrait De Parfum",
@@ -18767,7 +18789,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con cereza negra, iris y cuero. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Divin Asylum | EDP",
@@ -18785,7 +18808,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con pomelo, vetiver y ámbar gris. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Aquarius | EDP",
@@ -18803,7 +18827,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con algas marinas, ámbar gris y maderas. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Aries | EDP",
@@ -18821,7 +18846,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con granada, fresia y pimienta rosa. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Cancer | EDP",
@@ -18839,7 +18865,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con naranja, flor de azahar y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Gemini | EDP",
@@ -18857,7 +18884,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, cedro y ambroxan. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Leo | EDP",
@@ -18875,7 +18903,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con bergamota, vainilla y ámbar. Deja una estela prolija y sensual, muy pegada a la piel.",
-    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes."
+    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Libra | EDP",
@@ -18893,7 +18922,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con azafrán, violeta y mirra. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Pisces | EDP",
@@ -18911,7 +18941,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con grosella negra, baya de enebro y pachulí. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Sagittarius | EDP",
@@ -18929,7 +18960,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con flor del cerezo, iris y almizcle. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Scorpio | EDP",
@@ -18947,7 +18979,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con davana, ron y tabaco. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Taurus | EDP",
@@ -18965,7 +18998,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con jengibre, madera de amyris y almizcle. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Genesis Virgo | EDP",
@@ -18983,7 +19017,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con fruta de la pasión, oud y papiro. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Pinnace Noir | EDP",
@@ -19001,7 +19036,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con manzana, canela y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Spectre | EDP",
@@ -19019,7 +19055,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con incienso, cuero y humo. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Thunder | Extrait De Parfum",
@@ -19037,7 +19074,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con lavanda, vainilla y haba tonka. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Vulcan Sable | EDP",
@@ -19055,7 +19093,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con whisky, haba tonka y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Ana Abiyedh Rouge | EDP",
@@ -19073,12 +19112,14 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con pera nashi, caramelo y ámbar gris. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Asad KIT 2x100Ml | EDP",
     "marca": "LATTAFA",
-    "generada": true
+    "generada": true,
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LATTAFA - Confidential Platinium | EDP",
@@ -19096,7 +19137,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cítricos, notas marinas y ámbar gris. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LATTAFA - Eclaire Pistache | EDP",
@@ -19114,7 +19156,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pistacho, flores y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Fakhar Gold Extract | EDP",
@@ -19132,7 +19175,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con mandarina, cuero y ámbar. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Fakhar Platin Silver | EDP",
@@ -19150,7 +19194,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con guayaba, incienso y ámbar. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Habik For Men | EDP",
@@ -19168,7 +19213,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cardamomo, lavanda y sándalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LATTAFA - Habik For Woman | EDP",
@@ -19186,7 +19232,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con pera, lirio y ámbar. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Hayaati Al Maleky | EDP",
@@ -19204,7 +19251,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con pimienta rosa, cedro y ámbar. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - His Confession | EDP",
@@ -19222,7 +19270,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con mandarina, tuberosa y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LATTAFA - Musamam | EDP",
@@ -19240,7 +19289,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con azafrán, lavanda y akigalawood. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Opulence Oud | EDP",
@@ -19258,7 +19308,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con azafrán, oud y rosa. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Oud Mood | Elixir",
@@ -19276,7 +19327,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con azafrán, oud y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Petra | EDP",
@@ -19294,7 +19346,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con ron, nardos y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Pride Art Of Universe | EDP",
@@ -19312,7 +19365,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con mandarina, pera y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Qaaed | EDP",
@@ -19330,7 +19384,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con canela, oud y ámbar. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Qimmah For Men | EDP",
@@ -19348,7 +19403,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con oud, lavanda y pachuli. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LATTAFA - Qimmah For Women | EDP",
@@ -19366,7 +19422,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con almendra, jazmin y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Queen Of Arabia | EDP",
@@ -19384,7 +19441,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con coco, sandalo y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Sondos | EDP",
@@ -19402,7 +19460,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con mandarina, tuberosa y vainilla. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Taureau De Combat | EDP",
@@ -19420,7 +19479,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con cardamomo, tabaco y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Victoria | EDP",
@@ -19438,17 +19498,20 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con limón, rosa y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Yara KIT - 2x100ml | EDP",
     "marca": "LATTAFA",
-    "generada": true
+    "generada": true,
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Yara KIT - 4x25ml | EDP",
     "marca": "LATTAFA",
-    "generada": true
+    "generada": true,
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Alpine Homme Sport | EDP",
@@ -19466,7 +19529,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con mandarina, cedro y sándalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Athena | EDP",
@@ -19484,7 +19548,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con bergamota, iris y sándalo. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Bad Femme | EDP",
@@ -19502,7 +19567,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con azafrán, ámbar y ámbar gris. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Bad Homme | EDP",
@@ -19520,7 +19586,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pimienta negra, pimienta y maderas. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Candid Tonight | EDP",
@@ -19538,7 +19605,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con bergamota, jazmín y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Céleste | EDP",
@@ -19556,7 +19624,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con frutas, flores blancas y almizcle. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Desirable Addiction | EDP",
@@ -19574,7 +19643,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con limón, pana cotta y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Floral Profumo | EDP",
@@ -19592,7 +19662,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con jazmín sambac, jazmín y benjuí. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Jean Lowe Fraiche | EDP",
@@ -19610,7 +19681,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con cítricos, notas acuáticas y oud. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Jean Lowe Matiere | EDP",
@@ -19628,7 +19700,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con narciso, rosa y oud. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Jean Lowe Noir | EDP",
@@ -19646,7 +19719,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con madera de oud, rosa y ámbar. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Jean Lowe Vibe | EDP",
@@ -19664,7 +19738,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con limón, albaricoque y higo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Intrude | EDP",
@@ -19682,7 +19757,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con pera, nardos y pachulí. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Philos Centro | EDP",
@@ -19700,7 +19776,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con pomelo, jazmín y almizcle. Deja una estela prolija y sensual, muy pegada a la piel.",
-    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes."
+    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Salvo Intense | EDP",
@@ -19718,7 +19795,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, lavanda y ambroxan. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Yeah Man | EDP",
@@ -19736,7 +19814,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con manzana, bayas de enebro y ambroxan. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "RASASI - Hawas For Her | EDP",
@@ -19754,7 +19833,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con lichi, rosa y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "RAYHAAN - Ayka For Her | EDP",
@@ -19772,7 +19852,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, peonía y sándalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "RAYHAAN - Cadiz | EDP",
@@ -19790,7 +19871,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con cítricos, lavanda y cedro. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "RAYHAAN - Floriana | EDP",
@@ -19808,7 +19890,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con flor de azahar, nardos y vainilla. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "RAYHAAN - Imperia | EDP",
@@ -19826,7 +19909,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, jazmín y sándalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "RAYHAAN - Jungle Vibe | EDP",
@@ -19844,7 +19928,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con higo, notas verdes y sándalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "RAYHAAN - Lion | EDP",
@@ -19862,7 +19947,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con lavanda, canela y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "RAYHAAN - Nocturno | EDP",
@@ -19880,7 +19966,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, lavanda y amberwood. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "RAYHAAN - Ocean Rush | EDP",
@@ -19898,7 +19985,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cascalone, lavanda y ámbar. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "RAYHAAN - Pretty In Pink | EDP",
@@ -19916,7 +20004,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cassis, rosa y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "RAYHAAN - Seville | EDP",
@@ -19934,7 +20023,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con naranja, notas florales y almizcle. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May 121 444 | EDT",
@@ -19952,7 +20042,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con lima, azafrán y avellana. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May 121 VIP Pink 872 | EDT",
@@ -19969,7 +20060,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con rosa, vainilla y flores blancas. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Allure Intense 1210 | EDT",
@@ -19987,7 +20079,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con : frescas y vibrantes, aromas intensos y : almizcle intenso y duradero. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Deluxe Belle Vie | EDT | 100ml + Body Spray 75ml",
@@ -20005,7 +20098,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con bergamota, rosa y pachulí. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Black Car 491 | EDT",
@@ -20022,7 +20116,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cuero, especias y oud. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Black Diamond 848 | EDT",
@@ -20039,7 +20134,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con oud, ámbar y especias. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Black Market 437 | EDT",
@@ -20056,7 +20152,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cuero, especias y oud. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Blue Fizz 851 | EDT",
@@ -20074,7 +20171,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cítricos, especias y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Body Mist Frosted Vanilla Raspberry 1188",
@@ -20091,7 +20189,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con frambuesa y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Body Mist Pink Rose Petal 1188",
@@ -20108,7 +20207,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con rosa y almizcle. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Body Mist Sweet Sweet Dahlia 1188",
@@ -20125,7 +20225,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con dalia, vainilla y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Cezar 894 | EDT",
@@ -20143,7 +20244,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, lavanda y cedro. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Cool Minds 444 | EDT",
@@ -20160,7 +20262,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cítricos y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Cross 442 | EDT",
@@ -20177,7 +20280,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con oud, ámbar y especias. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Darknet 442 | EDT",
@@ -20195,7 +20299,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con bergamota, lavanda y pachulí. Deja una estela prolija y sensual, muy pegada a la piel.",
-    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes."
+    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Fantasia 889 | EDT",
@@ -20212,7 +20317,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con rosa, vainilla y flores blancas. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Gold Dust 903 | EDT",
@@ -20230,7 +20336,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con bergamota, jazmín y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Ki Ki 849 | EDT",
@@ -20247,7 +20354,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con flores, almizcle y rosa. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Luna Deluxe 890 | EDT",
@@ -20264,7 +20372,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con flores, almizcle y rosa. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Miss Bloom 883 | EDT",
@@ -20281,7 +20390,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con flores y almizcle. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Royal Cobra 219 | EDT",
@@ -20298,7 +20408,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con especias, oud y ámbar. Deja una estela prolija y sensual, muy pegada a la piel.",
-    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes."
+    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Vida Vida 1088 | EDT",
@@ -20315,7 +20426,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con flores, almizcle y frutas. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Vip Night 847 | EDT",
@@ -20333,7 +20445,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, lavanda y ámbar. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SWISS ARABIAN - Shirley May Voyager 899 | EDT",
@@ -20350,7 +20463,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cítricos, almizcle y notas marinas. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ZIMAYA - Fatima | Extrait De Parfum",
@@ -20368,7 +20482,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con ruibarbo, rosa y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ZIMAYA - Fatima Velvet Love | Extrait De Parfum",
@@ -20386,7 +20501,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con maracuya, lirio de los valles y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ZIMAYA - Hayam | EDP",
@@ -20404,7 +20520,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con flores blancas, jazmín sambac y almizcle blanco. Deja una estela prolija y sensual, muy pegada a la piel.",
-    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes."
+    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "BRITNEY SPEARS - Fantasy | EDP",
@@ -20422,7 +20539,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con kiwi, chocolate blanco y almizcle. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "BURBERRY - London For Woman | EDP",
@@ -20440,7 +20558,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con mandarina, madreselva y almizcle. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "CACHAREL - Anais Anais | EDT",
@@ -20458,7 +20577,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con bergamota, jacinto y musgo de roble. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "CACHAREL - Yes I Am Delicious | EDP",
@@ -20476,7 +20596,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con cacao, flor de azahar y chocolate oscuro. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "CALVIN KLEIN - CK IN2U Fem | EDT",
@@ -20494,7 +20615,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con pomelo rosado, cactus y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "CALVIN KLEIN - CK One Shock | EDT",
@@ -20512,7 +20634,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con limón, cardamomo y tabaco. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "CALVIN KLEIN - Eternity Flame Fem | EDP",
@@ -20530,7 +20653,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con mandarina, guisante de olor y lánano. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "CALVIN KLEIN - Eternity For Men | EDT",
@@ -20548,7 +20672,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con lavanda, salvia y sándalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "CALVIN KLEIN - Eternity For Woman | EDT",
@@ -20566,7 +20691,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con notas verdes, clavel y almizcle. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "CALVIN KLEIN - Euphoria For Women | EDP",
@@ -20584,7 +20710,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con granada, orquídea negra y caoba. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "DOLCE & GABBANA - The One Gold | EDT",
@@ -20602,7 +20729,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con naranja, esclarea y amberwood. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ELIZABETH ARDEN - Red Door | EDT",
@@ -20610,7 +20738,8 @@
     "notas_salida": "Violeta, ylang-ylang, rosa damascena, Lila",
     "notas_corazon": "Rosa de Francia, jazmín, orquídea, lirio de los valles, heliotropo",
     "notas_fondo": "Sándalo, almizcle, pachulí, cedro",
-    "generada": true
+    "generada": true,
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMANI - Stronger With You | EDT",
@@ -20628,7 +20757,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con cardamomo, castaña y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "G. SABATINI - Gabriela Sabatini | EDT",
@@ -20646,7 +20776,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con aldehido, rosa y sándalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "HUGO BOSS - Bottled | Elixir",
@@ -20654,7 +20785,8 @@
     "notas_salida": "Cacao, Especias, bergamota",
     "notas_corazon": "Especias, geranio, maderas",
     "notas_fondo": "Sándalo, ámbar, vetiver",
-    "generada": true
+    "generada": true,
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "HUGO BOSS - Bottled Infinite | EDP",
@@ -20672,7 +20804,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con manzana, nuez moscada y pétalos de rosa. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "HUGO BOSS - In Motion | EDT",
@@ -20690,7 +20823,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con pomelo, aloe vera y sándalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ISSEY MIYAKE - L'eau D'issey Woman | EDT",
@@ -20708,7 +20842,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con cítricos, flor de loto y maderas. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "JACQUES BOGART - Silver Scent | EDT",
@@ -20726,7 +20861,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, lavanda y cedro. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "JACQUES BOGART - Silver Scent Intense | EDT",
@@ -20744,7 +20880,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, especias y ámbar. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LANCÔME - La Vie Est Belle | EDP",
@@ -20762,7 +20899,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con grosella negra, iris y pachulí. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MARINA DE BOURBON - Rouge Royal | EDP",
@@ -20780,7 +20918,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con fresa, ylang-ylang y musgo de roble y opopónaco. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MONTBLANC - Signature Fem | EDP",
@@ -20798,7 +20937,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pimienta rosa, rosa y sándalo. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "SCUDERIA FERRARI - Racing Black | EDT",
@@ -20816,7 +20956,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con bergamota, geranio y cedro. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "SCUDERIA FERRARI - Racing Red | EDT",
@@ -20834,7 +20975,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, cedro y pachulí. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Pinnace | EDP",
@@ -20852,7 +20994,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con canela, especias y cuero. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Improved Version | Parfum",
@@ -20870,7 +21013,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, abedul y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Intense Men | Extrait De Parfum",
@@ -20888,7 +21032,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con limón, abedul y almizcle. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ZIMAYA - Sharaf The Club | EDP",
@@ -20906,7 +21051,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con piña, abedul y musgo de roble. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "BRITNEY SPEARS - Fantasy Hidden | EDP",
@@ -20924,7 +21070,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con naranja, dulces y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "HALLOWEEN - Man | EDT",
@@ -20942,7 +21089,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con martini, canela y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "HALLOWEEN - Man X | EDT",
@@ -20960,7 +21108,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con cardamomo, café y haba tonka. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "HALLOWEEN - Freesia | EDT",
@@ -20978,7 +21127,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con pera, fresia y almizcle. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - King Of Arabia | EDP",
@@ -20996,7 +21146,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con frambuesa, cedro y cuero. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMANI - Stronger With You Intensely | EDP",
@@ -21014,7 +21165,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con pimienta rosa, caramelo y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "PACO RABANNE - One Million | EDT",
@@ -21032,7 +21184,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con mandarina, canela y ámbar. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "F. AVENUE - Luscious | EDP",
@@ -21050,7 +21203,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pistacho, cacahuates y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "F. AVENUE - Meringue | EDP",
@@ -21068,7 +21222,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con piña, gamuza y vainilla. Deja una estela prolija y sensual, muy pegada a la piel.",
-    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes."
+    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "F. AVENUE - After Effect | EDP",
@@ -21086,7 +21241,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con canela, tabaco y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMAF - Match Point | EDP",
@@ -21103,7 +21259,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con mandarina, gamuza y bergamota. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "BHARARA - Rose | EDP",
@@ -21121,7 +21278,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con azafran, rosa y ambar. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Luxe Bold | EDP",
@@ -21139,7 +21297,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con grosella negra, azucena y almizcle. Deja una estela prolija y sensual, muy pegada a la piel.",
-    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes."
+    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Sceptre Desert | EDP",
@@ -21157,7 +21316,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con fresa, caramelo y cuero. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Mohra | EDP",
@@ -21175,7 +21335,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con lavanda, pimienta negra y cedro. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Luxe Emerald | EDP",
@@ -21193,7 +21354,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con lichi, peonia y praliné. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Luxe Nightlife | EDP",
@@ -21211,7 +21373,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con gardenia, pachuli y caramelo. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMAF - Tag Donna Colorata | EDP",
@@ -21229,7 +21392,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con petitgrain, flor de azahar del naranjo y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "RAYHAAN - Pacific Aura | EDP",
@@ -21247,7 +21411,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con menta, albahaca y higo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Your Touch For Women | EDP",
@@ -21265,7 +21430,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con frambuesa, rosa y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "RASASI - Hawas Pink | EDP",
@@ -21283,7 +21449,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con canela, malvavisco y algodon de azúcar. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Al Areeq Gold | EDP",
@@ -21301,7 +21468,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con azafrán, gamuza y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Al Areeq Silver | EDP",
@@ -21319,7 +21487,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con cardamomo, tabaco y cuero. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "RASASI - Hawas Atlantis For Men | EDP",
@@ -21337,7 +21506,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con bergamota, notas acuaticas y trozos de madera a la deriva. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Urban Man | EDP",
@@ -21355,7 +21525,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con bergamota, lavanda y vetiver. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "RAYHAAN - Cordova | EDP",
@@ -21373,7 +21544,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con cuero, pachuli y ambar. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "RASASI - Hawas Viper | EDP",
@@ -21391,7 +21563,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con azafran, tabaco y balsamo de gurjum. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "RAYHAAN - Tonquin Giza | EDP",
@@ -21409,7 +21582,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con especias, almendra amarga y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "RAYHAAN - Pharaoh | EDP",
@@ -21427,7 +21601,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con cardamomo, cafe y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "RAYHAAN - Nocturno ELIXIR | EDP",
@@ -21445,7 +21620,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con ralladura de limon, lavanda y sandalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "RAYHAAN - Fresh Wave | EDP",
@@ -21463,7 +21639,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, sandalo y cedro. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ZIMAYA - Zukhruf Black | EDP",
@@ -21481,7 +21658,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con nuez moscada, lavanda y regaliz. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "RAYHAAN - Tiger | EDP",
@@ -21499,7 +21677,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con nuez moscada, leche y ambar. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Veneno Scarlet | EDP",
@@ -21517,7 +21696,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con fresa, frambuesa y cuero. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Pride Art Of Arabia III | EDP",
@@ -21535,7 +21715,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con incienso de olibano, datiles y mirra. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMANI - My Way | EDP",
@@ -21553,7 +21734,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con flor de azahar del naranjo, nardos y vainilla. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Mist Body Splash Badee Al Oud Noble Blush | EDP",
@@ -21571,7 +21753,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con leche de rosa, almendra y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMANI - Acqua Di Gio | EDT",
@@ -21589,7 +21772,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con lima, notas marinas y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMANI - Acqua Di Gio Profondo | EDP",
@@ -21607,7 +21791,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con notas marinas, cipres y resina. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Precieux Iv | Extrait De Parfum",
@@ -21625,7 +21810,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con sal de mar, ylang-ylang y crema batida. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Intense Woman Black | EDP",
@@ -21643,7 +21829,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con rosa, nuez moscada y pachuli. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ASRAR - Faris Al Arab | EDP",
@@ -21661,7 +21848,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con licor de cereza, ambar y sandalo. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Jardin De Reve | EDP",
@@ -21679,7 +21867,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con magnolia, jazmin y almizcle. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "BHARARA - Rome Extradose Pour Femme | EDP",
@@ -21697,7 +21886,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con bergamota, coco y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Elite | EDP",
@@ -21715,7 +21905,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con pimienta, rosa y vetiver. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Intense Overdose | Extrait De Parfum",
@@ -21733,7 +21924,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con piña, musgo y pachuli. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "BURBERRY - London For Men | EDT",
@@ -21751,7 +21943,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con lavanda, canela y cuero. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "BHARARA - Rome La Bomba | EDP",
@@ -21769,7 +21962,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con pitahaya, peonia y vainilla. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Maitre De Blue | EDP",
@@ -21787,7 +21981,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con toronja, jazmin y ambar. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "AL WATANIAH - Sultan Al Lail | EDP",
@@ -21805,7 +22000,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con citricos, geranio y vetiver. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ASRAR - Milky Way | EDP",
@@ -21822,7 +22018,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con ciruela, leche y raiz de lirio. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ASRAR - Vanilla Aura | EDP",
@@ -21840,7 +22037,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con bergamota, lirio de los valles y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Reyna | EDP",
@@ -21858,7 +22056,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con mandarina, frambuesa y malvavisco. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "AL WATANIAH - Al Layl | EDP",
@@ -21876,7 +22075,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con lavanda, frambuesa y cafe. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ORIENTICA - Amber Rouge | EDP",
@@ -21894,7 +22094,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con azafran, jazmin y amberwood. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "AZZARO - Chrome | EDT",
@@ -21912,7 +22113,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con limon, jazmin y musgo de roble. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "AZZARO - The Most Wanted | Parfum",
@@ -21929,7 +22131,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con jengibre, notas amaderadas y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "BVLGARI - Man In Black | Parfum",
@@ -21947,7 +22150,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con especias, iris y notas amaderadas. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "CAROLINA HERRERA - Bad Boy | Elixir",
@@ -21965,7 +22169,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con salvia, iris y cuero. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "DIOR - Homme Intense | EDP",
@@ -21982,7 +22187,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con iris, almizcle y cedro. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MOSCHINO - Toy 2 Pearl | EDP",
@@ -21990,7 +22196,8 @@
     "notas_salida": "limon, oregano, arena",
     "notas_corazon": "fresia, jazmin",
     "notas_fondo": "almizcle, vetiver, cipres",
-    "generada": true
+    "generada": true,
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ELIZABETH ARDEN - 5th Avenue NYC Limited Editon | EDP",
@@ -22008,7 +22215,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con manzana, durazno y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "RALPH LAUREN - Polo Blue | EDT",
@@ -22026,7 +22234,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con mandarina, geranio y gamuza. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ORIENTICA - Dynasty | EDP",
@@ -22044,7 +22253,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, frambuesa y pachuli. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Fuego Intenso | EDP",
@@ -22062,7 +22272,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, ciruela y almizcle blanco. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "AL WATANIAH - Watani Pink | EDP",
@@ -22080,7 +22291,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con citricos, nardos y cacao. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Ombre D´or | EDP",
@@ -22098,7 +22310,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con lima, iris y almizcle. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Glacier Flora | EDP",
@@ -22116,7 +22329,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, jazmin y almizcle blanco. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "DOLCE & GABBANA - Intenso | EDP",
@@ -22134,7 +22348,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con lavanda, geranio y tabaco. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "PACO RABANNE - One Millon Lucky | EDT",
@@ -22152,7 +22367,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pomelo, ciruela y avellana. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "CAROLINA HERRERA - 212 Men NYC | EDT",
@@ -22170,7 +22386,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con notas verdes, violeta y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - So Candid Pour Homme | EDP",
@@ -22187,7 +22404,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con mandarina, haba tonka y esclarea. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Irida | EDP",
@@ -22205,7 +22423,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con jengibre, jazmin sambac y almizcle. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Mishlah | EDP",
@@ -22223,7 +22442,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con lavanda, pimienta y almizcle. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Ana Abiyedh Scarlet | EDP",
@@ -22241,7 +22461,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pimienta rosa, nuez moscada y haba tonka. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Sutoor | EDP",
@@ -22259,7 +22480,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con cardamomo, durazno y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Maahir Gold | EDP",
@@ -22277,7 +22499,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con bergamota, durazno y sandalo. Deja una estela prolija y sensual, muy pegada a la piel.",
-    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes."
+    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Al Noble Safeer | EDP",
@@ -22295,7 +22518,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con pomelo, pimienta y caramelo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Atlas Canyon | EDP",
@@ -22313,7 +22537,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, lirio de los valles y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Awraq Al Oud | EDP",
@@ -22330,7 +22555,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con nuez moscada, oud y canela. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Ayaam For Women | EDP",
@@ -22348,7 +22574,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con jengibre, pimienta y coco. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Ishq al Shuyukh Silver | EDP",
@@ -22366,7 +22593,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con limon, pimienta negra y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Khamrah Waha | EDP",
@@ -22384,7 +22612,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, iris y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Rave Nora | EDP",
@@ -22402,7 +22631,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con azafran, jazmin y ambar. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "EMPER - Legend Elixir | EDP",
@@ -22420,7 +22650,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, pimienta y vetiver. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Monocline 02 | EDP",
@@ -22438,7 +22669,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con pomelo, lirio y sandalo. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Pink Shimmer Secret Intense | EDP",
@@ -22456,7 +22688,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con cereza, peonia y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ZIMAYA - Yaa Umbee | EDP",
@@ -22464,7 +22697,8 @@
     "notas_salida": "mandarina",
     "notas_corazon": "jazmin, ylang-ylang, lirio de los valles, sal",
     "notas_fondo": "vainilla, almizcle, sandalo, almizcle",
-    "generada": true
+    "generada": true,
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "XERJOFF - Naxos 1861 | EDP",
@@ -22482,7 +22716,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con lavanda, canela y miel. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "AL WATANIAH - Amnia | EDP",
@@ -22500,7 +22735,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pimienta rosa, flor de azahar del naranjo y almendra. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "AL WATANIAH - Sabah Al Ward Delilah | EDP",
@@ -22518,7 +22754,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con mandarina, fresa y malvavisco. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Jouri | EDP",
@@ -22536,7 +22773,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con naranja, peonia y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Fahad | EDP",
@@ -22554,7 +22792,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con mandarina, flor de azahar del naranjo y pachuli. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LATTAFA - Ana Abiyedh Leather | EDP",
@@ -22572,7 +22811,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con cardamomo, frambuesa y cuero. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Bayaan | EDP",
@@ -22590,7 +22830,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con pimienta rosa, rosa y praline. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Pride Royal Sapphire | EDP",
@@ -22608,7 +22849,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con mandarina, rosa y ambar gris. Deja una estela prolija y sensual, muy pegada a la piel.",
-    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes."
+    "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Rose Origami | EDP",
@@ -22626,7 +22868,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con cardamomo, ylang-ylang y cafe. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "RAYHAAN - Azul | EDP",
@@ -22644,7 +22887,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con limon, flor del pomelo y sandalo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "YVES SAINT LAURENT - Y Eau De Parfum | EDP",
@@ -22662,7 +22906,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con manzana, geranio y amberwood. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "VALENTINO - Donna Born In Roma Coral Fantasy | EDP",
@@ -22680,7 +22925,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con naranja, jazmin y almizcle ambreta. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "GIVENCHY - L'Interdit | EDP",
@@ -22698,7 +22944,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pera, nardos y pachuli. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "JEAN PAUL GAULTIER - Le Male Le Parfum | EDP Intense",
@@ -22716,7 +22963,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cardamomo, iris y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMANI - Code | EDT",
@@ -22733,7 +22981,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con mandarina, haba tonka y lavanda. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "PACO RABANNE - Fame | EDP",
@@ -22751,7 +23000,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con bergamota, jazmin y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "RIIFFS - Seasons Drift | EDP",
@@ -22769,7 +23019,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con pomelo, esclarea y cedro. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "RIIFFS - Seasons Rise | EDP",
@@ -22787,7 +23038,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pimienta rosa, nuez moscada y caramelo. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "RIIFFS - Taif | EDP",
@@ -22805,7 +23057,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con jengibre, flor de azahar del naranjo y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "BHARARA - Rome Melancholia Pour Homme | EDP",
@@ -22823,7 +23076,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con lavanda, nuez moscada y coco. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMAF - Checkmate Queen | EDP",
@@ -22841,7 +23095,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con notas verdes, nardos y sandalo. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "BHARARA - Rome Paradox | EDP",
@@ -22859,7 +23114,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pera, flor de azahar del naranjo y ambar. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Perle D'or | EDP",
@@ -22877,7 +23133,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, flor de azahar del naranjo y caramelo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "AL WATANIAH - Ghala | EDP",
@@ -22895,7 +23152,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con azafran, jazmin y ambar gris. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Jorge Di Profumo Aqua | EDP",
@@ -22913,7 +23171,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con neroli, jazmin y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "AL WATANIAH - Kenz Al Malik | EDP",
@@ -22931,7 +23190,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con pomelo, jazmin y vetiver. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LATTAFA - Rave Plato | EDP",
@@ -22949,7 +23209,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con mandarina, pimienta y cedro. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LATTAFA - Rave Pure Desire Intense | EDP",
@@ -22967,7 +23228,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con bergamota, jazmin y pachuli. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "AFNAN - Supremacy In Heaven | EDP",
@@ -22985,7 +23247,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, te verde y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - la Vivacite Intensa | EDP",
@@ -23003,7 +23266,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pera, iris y praline. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ASRAR - Oh Honey | EDP",
@@ -23021,7 +23285,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con manzana, flores blancas y miel. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Rose Seduction Vip Femme | EDP",
@@ -23039,7 +23304,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con pimienta rosa, rosa y notas amaderadas. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "NEW BRAND - Chic'n Glam Elixir | Elixir",
@@ -23057,7 +23323,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con naranja, durazno y vainilla. Deja una estela delicada y versátil para cualquier momento.",
-    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
+    "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Eau De Brun | EDP",
@@ -23075,7 +23342,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, canela y haba tonka. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMAF - Odyssey Toffee Coffee | EDP",
@@ -23093,7 +23361,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con azafran, flores blancas y cafe. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "KHADLAJ - Shiyaaka Sky | EDP",
@@ -23111,7 +23380,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, flor de azahar del naranjo y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - La Vita | EDP",
@@ -23129,7 +23399,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con pomelo, iris y praline. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ASDAAF - Ameerat Al Arab Sugar Crown | EDP",
@@ -23147,7 +23418,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con naranja, durazno y ambroxan. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Man | EDT",
@@ -23165,6 +23437,7 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con mandarina, canela y ambar. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   }
 ]
