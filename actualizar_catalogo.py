@@ -769,6 +769,15 @@ if len(fichas_base) >= 100:
 else:
     print(f"AVISO: base de fichas reales demasiado chica ({len(fichas_base)}). No se reescribe fichas.json.")
 
+
+# Versión de datos: data.js la agrega como ?v= a products.json/fichas.json/
+# novedades.json para que el celular (que cachea fetch() mucho más agresivo
+# que los 600s del CDN de GitHub Pages) siempre pida el archivo nuevo después
+# de cada corrida del cron, en vez de quedarse con la copia vieja.
+import time as _time
+with open("data/version.json", "w", encoding="utf-8") as f:
+    json.dump({"v": int(_time.time())}, f)
+
 print("Listo: data/products.json, data/fichas.json y data/novedades.json actualizados.")
 
 # ---------- 8. SINCRONIZAR PRODUCTOS A NUESTRO SUPABASE ----------

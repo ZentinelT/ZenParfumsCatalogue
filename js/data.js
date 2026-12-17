@@ -5,13 +5,20 @@ var FICHAS = {};
 var NOVEDADES = { nuevos: [], restock: [] };
 
 function loadCatalogData() {
-  return Promise.all([
-    fetch("data/products.json").then(function(r){ return r.json(); }),
-    fetch("data/fichas.json").then(function(r){ return r.json(); }).catch(function(){ return []; }),
-    fetch("data/novedades.json")
-      .then(function(r){ return r.ok ? r.json() : { nuevos: [], restock: [] }; })
-      .catch(function(){ return { nuevos: [], restock: [] }; })
-  ]).then(function(results){
+  return fetch("data/version.json", { cache: "no-store" })
+    .then(function(r){ return r.ok ? r.json() : {}; })
+    .catch(function(){ return {}; })
+    .then(function(ver){
+      var v = ver && ver.v ? "?v=" + ver.v : "";
+      return Promise.all([
+        fetch("data/products.json" + v).then(function(r){ return r.json(); }),
+        fetch("data/fichas.json" + v).then(function(r){ return r.json(); }).catch(function(){ return []; }),
+        fetch("data/novedades.json" + v)
+          .then(function(r){ return r.ok ? r.json() : { nuevos: [], restock: [] }; })
+          .catch(function(){ return { nuevos: [], restock: [] }; })
+      ]);
+    })
+    .then(function(results){
     PRODS = results[0];
     var raw = results[1] || [];
     raw.forEach(function(f){
