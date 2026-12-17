@@ -624,9 +624,9 @@
     "n": "SWISS ARABIAN - Shirley May Gold Dust 903 | EDT"
   },
   "2265": {
-    "confianza": "baja",
-    "fuente": "sin dato, default",
-    "g": "unisex",
+    "confianza": "alta",
+    "fuente": "multiples revendedores (Daraz, vkart, BHF Mart) listan 'Shirley May Ki Ki 849' como 'For Women'",
+    "g": "mujer",
     "n": "SWISS ARABIAN - Shirley May Ki Ki 849 | EDT"
   },
   "2266": {
@@ -720,9 +720,9 @@
     "n": "CALVIN KLEIN - CK IN2U Men | EDT"
   },
   "2302": {
-    "confianza": "baja",
-    "fuente": "fragrantica.com (ambiguo: existen versiones separadas 'CK One Shock For Him' y 'For Her', el nombre del proveedor no especifica cuál)",
-    "g": "unisex",
+    "confianza": "alta",
+    "fuente": "fragrantica.com (CK One Shock For Him vs For Her: pirámide de notas cargada coincide con For Him — tabaco/ambar/pachuli/cardamomo/albahaca/osmanthus)",
+    "g": "hombre",
     "n": "CALVIN KLEIN - CK One Shock | EDT"
   },
   "2303": {
@@ -1110,14 +1110,14 @@
     "n": "LATTAFA - Hayaati Black Collection KIT | EDP"
   },
   "2483": {
-    "confianza": "baja",
-    "fuente": "sin dato, default",
+    "confianza": "alta",
+    "fuente": "multiples revendedores confirman contenido (Artisan Ethnique, Natural Oud, Tharwah Silver, Eternal Oud, Ishq Al Shuyukh Gold) y lo venden como 'unisex gift set'",
     "g": "unisex",
     "n": "LATTAFA - Pride KIT Box Nº 2 - 5x20ml | EDP"
   },
   "2489": {
-    "confianza": "baja",
-    "fuente": "sin dato, default",
+    "confianza": "alta",
+    "fuente": "contenido confirmado (Art of Arabia III, Ajwaa, Al Qiam Gold, Masa, Brioche Vanille), vendido como 'unisex'",
     "g": "unisex",
     "n": "LATTAFA - Pride KIT Box Nº 4 - 5x20ml | EDP"
   },
@@ -1128,8 +1128,8 @@
     "n": "LATTAFA - Pride Art Of Arabia III | EDP"
   },
   "2496": {
-    "confianza": "baja",
-    "fuente": "sin dato, default",
+    "confianza": "alta",
+    "fuente": "contenido confirmado (Nebras, Kashan, Art of Wood, Art of Universe, Ansaam Gold), vendido como 'unisex'",
     "g": "unisex",
     "n": "LATTAFA - Pride KIT Box Nº 3 - 5x20ml | EDP"
   },
