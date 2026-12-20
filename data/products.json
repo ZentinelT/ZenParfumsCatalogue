@@ -453,7 +453,7 @@
     "p": 58500,
     "c": "arabes",
     "g": "mujer",
-    "st": "ok",
+    "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2016_hqrbi4.jpg",
     "nt": "Salida durazno, peonia, osmanto, hojas de violeta, rosa, adehidos Notas de corazón: flor de azahar del naranjo, nardos, ciruela, rosa, heliotropo Notas de fondo: Almizcle, ambar, sandalo, musgo de roble",
     "p1": "$58.500"
@@ -908,7 +908,7 @@
     "p": 69000,
     "c": "arabes",
     "g": "hombre",
-    "st": "low",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2051_4qblds.jpg",
     "nt": "Salida Canela, manzana, bergamota Notas de corazón: Canela, lavanda, flor de azahar, lirio de los valles Notas de fondo: Vainilla, tabaco, ámbar, haba tonka, pachulí",
     "p1": "$69.000"
@@ -1116,7 +1116,7 @@
     "p": 74300,
     "c": "arabes",
     "g": "hombre",
-    "st": "low",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2067_2gv3bg.jpg",
     "nt": "Salida: Maracuyá, notas afrutadas, rosa, azafrán · Corazón: Oud, benjuí, pachulí · Fondo: Cuero, madera de gaiac, vainilla, ámbar, cedro, sándalo, ládano",
     "p1": "$74.300"
@@ -1781,7 +1781,7 @@
     "p": 80200,
     "c": "arabes",
     "g": "mujer",
-    "st": "out",
+    "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2118_2jkknl.jpg",
     "nt": "Salida pimienta rosa, bergamota, cardamomo Notas de corazón: guayaba, jengibre, lavanda Notas de fondo: palo santo, sandalo, incienso",
     "p1": "$80.200"
@@ -2914,7 +2914,7 @@
     "p": 70300,
     "c": "arabes",
     "g": "mujer",
-    "st": "out",
+    "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2205_hnvc27.jpg",
     "nt": "Salida Flor de azahar del naranjo, Bergamota Notas de corazón: Tuberosa, Jazmín Notas de fondo: Vainilla, Almizcle, Cedro",
     "p1": "$70.300"
@@ -9252,7 +9252,7 @@
     "p": 65000,
     "c": "arabes",
     "g": "mujer",
-    "st": "ok",
+    "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2729_xurgxy.webp",
     "nt": "Salida: pera, grosellas negras · Corazón: iris, jazmin, flor de azahar del naranjo · Fondo: praline, vainilla, haba tonka",
     "p1": "$65.000"
