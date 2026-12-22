@@ -23459,8 +23459,8 @@
     "genero": "Masculino"
   },
   {
-    "nombre_completo": "MAST - My Devotion",
-    "marca": "MAST",
+    "nombre_completo": "BHARARA - My Devotion | EDP",
+    "marca": "BHARARA",
     "notas_salida": "bergamota, galbano, lichi, manzana verde, pomelo rosado",
     "notas_corazon": "durazno, magnolia, peonia, narciso, hoja de higuera",
     "notas_fondo": "caramelo, vainilla, benjui, ambar gris, azucar",
@@ -23477,8 +23477,8 @@
     "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
   },
   {
-    "nombre_completo": "MAST - My Devotion Intense",
-    "marca": "MAST",
+    "nombre_completo": "BHARARA - My Devotion Intense | EDP",
+    "marca": "BHARARA",
     "notas_salida": "bergamota, naranja, lavanda",
     "notas_corazon": "flores blancas, geranio, rosa",
     "notas_fondo": "ambar gris, vainilla, almizcle blanco",
@@ -23495,8 +23495,8 @@
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
   },
   {
-    "nombre_completo": "MAST - Stronger Together",
-    "marca": "MAST",
+    "nombre_completo": "BHARARA - Stronger Together | Parfum",
+    "marca": "BHARARA",
     "notas_salida": "lavanda, cardamomo, pimienta rosa, elemi",
     "notas_corazon": "canela, manteca de iris, azucar, chocolate blanco",
     "notas_fondo": "vainilla, caramelo, cedro, cuero, musgo de roble, ambar gris, madera de guayaco",
@@ -23638,6 +23638,24 @@
     "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
   },
   {
+    "nombre_completo": "PARIS CORNER - Ophidian Mango Bliss | EDP",
+    "marca": "PARIS CORNER",
+    "notas_salida": "limon, jengibre, mango, bayas rojas",
+    "notas_corazon": "jazmin, cumarina",
+    "notas_fondo": "notas amaderadas, almizcle, ambar, oud, cipriol",
+    "generada": true,
+    "familia_olfativa": "Afrutados, Tropical, Dulce, Cítrico, Amaderado, Fresco, Fresco especiado, Aromático, Terpénico, Floral blanco",
+    "momento_dia": "Día / Tarde",
+    "estacion": "Primavera / Verano",
+    "clima": "Cálido / Templado",
+    "ocasion": "Uso diario, oficina, deporte y salidas al aire libre.",
+    "duracion": "Moderada (5h a 7h)",
+    "estela": "Moderada",
+    "proyeccion": "Media",
+    "descripcion": "Un perfume fresco y luminoso, con limon, jazmin y notas amaderadas. Deja una estela limpia, fácil de llevar todos los días.",
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+  },
+  {
     "nombre_completo": "FRENCH AVENUE - Ravine Ginger | Extrait De Parfum",
     "marca": "FRENCH AVENUE",
     "notas_salida": "jengibre, bergamota, limon",
@@ -23692,6 +23710,24 @@
     "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
   },
   {
+    "nombre_completo": "MAISON ALHAMBRA - Leoni Intense | EDP",
+    "marca": "MAISON ALHAMBRA",
+    "notas_salida": "lavanda, naranja, grosellas negras, petit grain, lavanda",
+    "notas_corazon": "jazmin, flor de azahar del naranjo",
+    "notas_fondo": "vainilla, ambar, cedro, almizcle",
+    "generada": true,
+    "familia_olfativa": "Floral blanco, Avainillado, Cítrico, Lavanda, Ámbar, Atalcado, Dulce, Aromático, Afrutados, Amaderado",
+    "momento_dia": "Día / Tarde",
+    "estacion": "Primavera / Verano",
+    "clima": "Cálido / Templado",
+    "ocasion": "Uso diario, oficina, deporte y salidas al aire libre.",
+    "duracion": "Moderada (5h a 7h)",
+    "estela": "Moderada",
+    "proyeccion": "Media",
+    "descripcion": "Un perfume fresco y luminoso, con lavanda, jazmin y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+  },
+  {
     "nombre_completo": "AL WATANIAH - Durrat al Aroos | EDP",
     "marca": "AL WATANIAH",
     "notas_salida": "cardamomo, azafran, cipriol",
@@ -23727,11 +23763,46 @@
     "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado."
   },
   {
+    "nombre_completo": "LATTAFA - Badee Al Oud Amethyst Fusion | EDP",
+    "marca": "LATTAFA",
+    "notas_salida": "mandarina, amaretto, ron",
+    "notas_fondo": "ambar, caramelo, pachuli, vainilla, benjui, sandalo",
+    "generada": true,
+    "familia_olfativa": "Ámbar, Avainillado, Afrutados, Almendrado, Amaderado, Cálido especiado, Cítrico, Ron, Dulce, Caramelo",
+    "momento_dia": "Tarde / Noche",
+    "estacion": "Otoño / Invierno",
+    "clima": "Templado / Fresco / Frío",
+    "ocasion": "Eventos, salidas nocturnas y reuniones de alto nivel.",
+    "duracion": "Excepcional (8h a 12h)",
+    "estela": "Intensa",
+    "proyeccion": "Muy alta",
+    "descripcion": "Un perfume cálido y amaderado, con mandarina, ambar y amaretto. Deja una estela intensa y con carácter que perdura por horas.",
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+  },
+  {
     "nombre_completo": "ARIANA GRANDE - Cloud | EDP",
     "marca": "ARIANA GRANDE",
     "notas_salida": "lavanda, pera, bergamota",
     "notas_fondo": "crema batida, coco, praline, almizcle, notas amaderadas, orquídea de vainilla",
     "generada": true
+  },
+  {
+    "nombre_completo": "MAISON ALHAMBRA - Glacier Le Noir | EDP",
+    "marca": "MAISON ALHAMBRA",
+    "notas_salida": "cardamomo, lavanda",
+    "notas_corazon": "iris",
+    "notas_fondo": "vainilla, notas amaderadas, notas orientales",
+    "generada": true,
+    "familia_olfativa": "Cálido especiado, Avainillado, Aromático, Lavanda, Iris, Atalcado, Violeta, Terrosos, Fresco especiado, Dulce",
+    "momento_dia": "Día / Tarde",
+    "estacion": "Primavera / Verano",
+    "clima": "Cálido / Templado",
+    "ocasion": "Uso diario, oficina, deporte y salidas al aire libre.",
+    "duracion": "Moderada (5h a 7h)",
+    "estela": "Moderada",
+    "proyeccion": "Media",
+    "descripcion": "Un perfume fresco y luminoso, con cardamomo, iris y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
   },
   {
     "nombre_completo": "ARMAF - Spartacus | EDP",
@@ -23776,6 +23847,23 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con pera, flor de azahar del naranjo y cedro. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+  },
+  {
+    "nombre_completo": "MAISON ALHAMBRA - The Trail | EDP",
+    "marca": "MAISON ALHAMBRA",
+    "notas_corazon": "aceite de cade",
+    "notas_fondo": "incienso, cipres",
+    "generada": true,
+    "familia_olfativa": "Aromático, Amaderado, Fresco especiado, Ámbar, Ahumado, Balsámico, Cálido especiado",
+    "momento_dia": "Tarde / Noche",
+    "estacion": "Otoño / Invierno",
+    "clima": "Templado / Fresco / Frío",
+    "ocasion": "Eventos, salidas nocturnas y reuniones de alto nivel.",
+    "duracion": "Excepcional (8h a 12h)",
+    "estela": "Intensa",
+    "proyeccion": "Muy alta",
+    "descripcion": "Un perfume cálido y amaderado, con aceite de cade, incienso y cipres. Deja una estela intensa y con carácter que perdura por horas.",
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
   },
   {
     "nombre_completo": "GIVENCHY - Pi | EDT",
@@ -23829,6 +23917,24 @@
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con notas marinas, nardos y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
     "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+  },
+  {
+    "nombre_completo": "NINA RICCI - Nina | EDT",
+    "marca": "NINA RICCI",
+    "notas_salida": "limon, lima, manzana granny smith",
+    "notas_corazon": "peonia, datura",
+    "notas_fondo": "praline, almizcle, cedro, arbol de manzano",
+    "generada": true,
+    "familia_olfativa": "Cítrico, Dulce, Fresco, Afrutados, Amaderado, Verde, Floral, Lactonico, Almizclado, Nueces",
+    "momento_dia": "Día / Tarde",
+    "estacion": "Primavera / Verano",
+    "clima": "Cálido / Templado",
+    "ocasion": "Uso diario, oficina, deporte y salidas al aire libre.",
+    "duracion": "Moderada (5h a 7h)",
+    "estela": "Moderada",
+    "proyeccion": "Media",
+    "descripcion": "Un perfume fresco y luminoso, con limon, peonia y praline. Deja una estela limpia, fácil de llevar todos los días.",
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
   },
   {
     "nombre_completo": "JEAN PAUL GAULTIER - La Belle | EDP",
