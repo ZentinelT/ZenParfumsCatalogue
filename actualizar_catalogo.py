@@ -759,6 +759,43 @@ for r in registros:
 if genero_manual_aplicados:
     print(f"Géneros aplicados desde genero_manual.json: {genero_manual_aplicados}")
 
+# ---------- 6g. "INSPIRADO EN" INVESTIGADO A MANO (fuente de verdad permanente) ----------
+# Las fichas generadas automáticamente (ficha_auto, sin ficha real de Belle) no traen
+# "inspirado en" porque no hay forma de deducirlo de notas/acordes: hace falta saber
+# qué perfume de diseñador/nicho está clonando cada producto, y eso se investigó uno
+# por uno en la web (Fragrantica, Parfumo, foros de dupes) y quedó cargado a mano en
+# data/inspirado_manual.json, clave = id de Belle. Igual que con genero_manual.json,
+# este paso corre SIEMPRE y solo completa el campo si la ficha no trae ya un dato
+# propio (real o cargado en una corrida anterior) — nunca pisa un "inspirado en" que
+# ya esté cargado. Para agregar o corregir un dato, se edita ese archivo a mano; nunca
+# lo reescribe este script.
+try:
+    with open("data/inspirado_manual.json", encoding="utf-8") as _im:
+        inspirado_manual = json.load(_im)
+except FileNotFoundError:
+    inspirado_manual = {}
+
+inspirado_manual_aplicados = 0
+for r in registros:
+    ov = inspirado_manual.get(str(r["id"]))
+    if not ov:
+        continue
+    fi_ov = _fichas_por_nombre_salida.get(r.get("n"))
+    if fi_ov is None:
+        continue
+    if fi_ov.get("inspirado_en") or fi_ov.get("inspirado_en_nombre"):
+        continue
+    fi_ov["inspirado_en"] = ov.get("inspirado_en", "")
+    fi_ov["inspirado_en_nombre"] = ov.get("inspirado_en_nombre", "")
+    fi_ov["inspiraciones"] = [{
+        "texto": ov.get("inspirado_en", ""),
+        "nombre": ov.get("inspirado_en_nombre", ""),
+        "imagen_url": "",
+    }]
+    inspirado_manual_aplicados += 1
+if inspirado_manual_aplicados:
+    print(f"'Inspirado en' aplicados desde inspirado_manual.json: {inspirado_manual_aplicados}")
+
 # ---------- 7. ESCRIBIR LOS JSON DE DATOS ----------
 with open("data/products.json", "w", encoding="utf-8") as f:
     json.dump(registros, f, ensure_ascii=False, indent=2)
