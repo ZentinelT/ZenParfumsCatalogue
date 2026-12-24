@@ -1330,10 +1330,10 @@
     "n": "MAISON ALHAMBRA - Maitre De Blue | EDP"
   },
   "2653": {
-    "confianza": "baja",
-    "fuente": "Búsqueda sin resultados concluyentes",
-    "inspirado_en": "Composición propia (sin inspirador documentado). Perfil aromático-cítrico-amaderado genérico; no se encontró ninguna fuente que la señale como clon de un perfume puntual.",
-    "inspirado_en_nombre": "Composición propia",
+    "confianza": "media",
+    "fuente": "Búsqueda web 24/12/2026: dos sitios de reseñas/dupes coinciden en D&G K EDT; notas publicadas calzan bien con la fórmula real de K EDT.",
+    "inspirado_en": "K Eau de Toilette (Dolce & Gabbana) — coincide con el perfil de notas (cítricos, naranja sanguina, enebro, limón de salida; lavanda, pimienta, salvia esclarea de corazón; vetiver, cedro, pachulí de fondo). Confirmado en dos fuentes independientes como el perfume de diseñador al que más se parece (una de ellas también lo compara con 'Ra'ed Luxe' de Lattafa, que a su vez es otro clon, no el original).",
+    "inspirado_en_nombre": "K (Dolce & Gabbana)",
     "n": "AL WATANIAH - Sultan Al Lail | EDP"
   },
   "2658": {
@@ -1610,10 +1610,10 @@
     "n": "XERJOFF - Naxos 1861 | EDP"
   },
   "2700": {
-    "confianza": "baja",
-    "fuente": "Búsqueda sin resultados concluyentes",
-    "inspirado_en": "Composición propia (sin inspirador documentado). No se encontró ninguna fuente confiable que la vincule a un perfume de diseñador o nicho.",
-    "inspirado_en_nombre": "Composición propia",
+    "confianza": "media",
+    "fuente": "Búsqueda web 24/12/2026: 'Amnia is definitely considered a dupe of Good Girl Midnight according to Fragrantica reviews' (también se la menciona cerca de Le Male Elixir y L'Interdit, pero con menor consenso).",
+    "inspirado_en": "Good Girl Midnight (Carolina Herrera) — citado explícitamente como dupe en reseñas de Fragrantica. Notas: pimienta rosa, almendra de salida; tuberosa, azahar de corazón; vainilla, haba tonka, pachulí de fondo.",
+    "inspirado_en_nombre": "Good Girl Midnight (Carolina Herrera)",
     "n": "AL WATANIAH - Amnia | EDP"
   },
   "2701": {
@@ -1764,10 +1764,10 @@
     "n": "ARMAF - Perle D'or | EDP"
   },
   "2723": {
-    "confianza": "baja",
-    "fuente": "Búsqueda sin resultados concluyentes",
-    "inspirado_en": "Composición propia (sin inspirador documentado). No se encontró ninguna fuente confiable que la vincule a un perfume de diseñador o nicho.",
-    "inspirado_en_nombre": "Composición propia",
+    "confianza": "alta",
+    "fuente": "Búsqueda web 24/12/2026: coincidencia de notas con BR540 confirmada en reseñas de retailers (dupe ~83% DNA match citado en varios sitios) y en la ficha de notas oficiales (Fragrantica-style): azafrán/jazmín/amberwood/ámbar gris/cedro/abeto balsámico.",
+    "inspirado_en": "Baccarat Rouge 540 (Maison Francis Kurkdjian) — ámbar amaderado con azafrán y jazmín de salida/corazón y ámbar gris, amberwood, cedro y abeto balsámico de fondo. Perfil de notas prácticamente idéntico al de BR540 (azafrán-jazmín-ambergris-cedro-resina de abeto es la fórmula clásica de sus clones); confirmado por reseñas y fichas de varios retailers.",
+    "inspirado_en_nombre": "Baccarat Rouge 540 (Maison Francis Kurkdjian)",
     "n": "AL WATANIAH - Ghala | EDP"
   },
   "2724": {
@@ -1918,10 +1918,10 @@
     "n": "AL WATANIAH - Dai'M | EDP"
   },
   "2745": {
-    "confianza": "baja",
-    "fuente": "Búsqueda sin resultados concluyentes",
-    "inspirado_en": "Composición propia (sin inspirador documentado). Es la versión \"Love\" de Durrat Al Aroos; no se halló que la línea esté documentada como clon de un perfume de diseñador específico.",
-    "inspirado_en_nombre": "Composición propia",
+    "confianza": "media",
+    "fuente": "Inferido del mismo dato que Durrat al Aroos (2754, misma línea/fórmula de Al Wataniah); no se encontró ficha propia con comparación directa para la versión 'Love'.",
+    "inspirado_en": "Myrrh & Tonka (Jo Malone) — versión 'Love' de Durrat Al Aroos, mismo perfil de notas (azafrán, cardamomo, cipriol / almizcle blanco, vainilla, gaiac, cumarina) y mismo inspirador citado para la línea.",
+    "inspirado_en_nombre": "Myrrh & Tonka (Jo Malone)",
     "n": "AL WATANIAH - Durrat Al Aroos Love | EDP"
   },
   "2746": {
@@ -1981,10 +1981,10 @@
     "n": "MAISON ALHAMBRA - Leoni Intense | EDP"
   },
   "2754": {
-    "confianza": "baja",
-    "fuente": "nichefragancias.com.ar (descripción de producto: notas de almizcle blanco, cipriol, vainilla, azafrán, cardamomo, madera de gaiac y cumarina, sin mención de inspiración)",
-    "inspirado_en": "Composición propia (sin inspirador documentado). La ficha de un revendedor (nichefragancias.com.ar) la describe solo como \"fragancia oriental femenina\" propia de Al Wataniah, sin mencionar ningún perfume original del que seria clon.",
-    "inspirado_en_nombre": "Composición propia",
+    "confianza": "media",
+    "fuente": "Búsqueda web 24/12/2026 (fuente tipo guía de dupes que cita a Fragrantica): 'inspired by Ana Abyad with Jo Malone Myrrh & Tonka as the closest match', con menciones adicionales a Erba Pura y Lattafa Ana Abiyedh White — varios candidatos, sin consenso único.",
+    "inspirado_en": "Myrrh & Tonka (Jo Malone) — citado como el match más cercano; también comparado con Erba Pura (Xerjoff) y Lattafa Ana Abiyedh White. Notas: azafrán, cardamomo, cipriol de salida; almizcle blanco, vainilla, gaiac y cumarina de fondo.",
+    "inspirado_en_nombre": "Myrrh & Tonka (Jo Malone)",
     "n": "AL WATANIAH - Durrat al Aroos | EDP"
   },
   "2755": {
