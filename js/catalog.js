@@ -85,8 +85,15 @@ function getList() {
   else if (cFil === "corporales") l = l.filter(isBodyCare);
   else if (cFil.indexOf("marca:") === 0) { var brand = cFil.slice(6); l = l.filter(function(p){ return p.b === brand; }); }
   if (cSrch) {
-    var q = cSrch;
-    l = l.filter(function(p){ return (p.b+" "+p.n+" "+p.nt).toLowerCase().indexOf(q) > -1; });
+    var qWords = simNorm(cSrch).split(/\s+/).filter(Boolean);
+    l = l.filter(function(p){
+      var fi = getFicha(p);
+      var hay = simNorm(
+        p.b+" "+p.n+" "+p.nt +
+        (fi ? " "+(fi.inspirado_en_nombre||"")+" "+(fi.inspirado_en||"") : "")
+      );
+      return qWords.every(function(w){ return hay.indexOf(w) > -1; });
+    });
   }
   if (!cNotesMode && (cSort === "asc" || cSort === "desc")) {
     l = l.slice().sort(function(a,b){
