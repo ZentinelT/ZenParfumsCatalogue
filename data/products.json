@@ -20,7 +20,7 @@
     "p": 84900,
     "c": "arabes",
     "g": "hombre",
-    "st": "low",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_1983_4dqpze.jpg",
     "nt": "Salida: Limón, menta, grosella negra, pimienta rosa Notas de corazón: Manzana verde, incienso, cedro Notas de fondo: Jengibre, sándalo, jazmín, pachulí",
     "p1": "$84.900"
@@ -1090,7 +1090,7 @@
     "p": 94000,
     "c": "arabes",
     "g": "unisex",
-    "st": "low",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2065_3z6not.jpg",
     "nt": "Salida: Manzana verde, bergamota, mandarina · Corazón: Cedro, petitgrain, cachemira, violeta · Fondo: Almizcle, musgo de roble, Amberwood",
     "p1": "$94.000"
@@ -1468,7 +1468,7 @@
     "c": "arabes",
     "g": "mujer",
     "st": "ok",
-    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2094_ahrkzy.jpg",
+    "i": "https://syylbuvjuekkanxynpps.supabase.co/storage/v1/object/public/productos/productos_2094_ahrkzy.jpg",
     "nt": "Salida jengibre, mandarina, pimienta rosa Notas de corazón: lavanda, praliné, cacao, jazmín Notas de fondo: vainilla, ámbar, almizcle",
     "p1": "$81.000"
   },
@@ -2015,7 +2015,7 @@
     "p": 67700,
     "c": "arabes",
     "g": "mujer",
-    "st": "ok",
+    "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2136_pgbx47.jpg",
     "nt": "Salida lichi, frambuesa, hojas de violeta Notas de corazón: rosa blanca, peonia, jazmin Notas de fondo: almizcle, vainilla",
     "p1": "$67.700"
@@ -5840,7 +5840,7 @@
     "c": "arabes",
     "g": "unisex",
     "st": "ok",
-    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2438_9n21nr.jpg",
+    "i": "https://syylbuvjuekkanxynpps.supabase.co/storage/v1/object/public/productos/productos_2438_9n21nr.jpg",
     "nt": "Salida toronja, bergamota, limon, tomillo, galbano Notas de corazón: vetiver, bayas de enebro, Grosella Negra, manzana, pimienta rosa, cedro, cipriol, rosa, jazmin Notas de fondo: ambar gris, cuero, vainilla, benjui, ladano",
     "p1": "$54.500"
   },
@@ -5930,7 +5930,7 @@
     "p": 78000,
     "c": "arabes",
     "g": "hombre",
-    "st": "ok",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2445_6xhjo8.jpg",
     "nt": "Salida: Ralladura de limon, bergamota, abrotano, menta · Corazón: lavanda, geranio, piña · Fondo: sandalo",
     "p1": "$78.000"
@@ -7469,7 +7469,7 @@
     "p": 97000,
     "c": "arabes",
     "g": "unisex",
-    "st": "ok",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2569_ru8xfl.jpg",
     "nt": "Salida durazno, frutas amarillas, naranja Notas de corazón: frutas, maracuya, mango, agua Notas de fondo: almizcle, ambar, vainilla",
     "p1": "$97.000"
@@ -7798,7 +7798,7 @@
     "p": 73000,
     "c": "arabes",
     "g": "mujer",
-    "st": "ok",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2595_3jguli.jpg",
     "nt": "Salida naranja, limon, mango, nectarina, azucar Notas de corazón: nenufar, flor de loto, caimito, fresia, frambuesa Notas de fondo: almizcle, coco, sandalo, vainilla",
     "p1": "$73.000"
@@ -8420,7 +8420,7 @@
     "p": 63900,
     "c": "arabes",
     "g": "hombre",
-    "st": "ok",
+    "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2662_aix2h1.jpg",
     "nt": "Salida: lavanda, bergamota · Corazón: frambuesa, jazmin, durazno, rosa · Fondo: cafe, cachemira, almizcle, sandalo, pachuli",
     "p1": "$63.900"
@@ -9447,7 +9447,7 @@
     "p": 58000,
     "c": "arabes",
     "g": "unisex",
-    "st": "ok",
+    "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2744_5myj8m.webp",
     "nt": "Salida: grosellas negras, mandarina, mango · Corazón: jazmin, rosa · Fondo: almendra, sandalo, vainilla, almizcle",
     "p1": "$58.000"
