@@ -21662,7 +21662,7 @@
     ]
   },
   {
-    "nombre_completo": "CALVIN KLEIN - CK IN2U Fem | EDT",
+    "nombre_completo": "CALVIN KLEIN - CK IN2U Her | EDT",
     "marca": "CALVIN KLEIN",
     "notas_salida": "Pomelo rosado, bergamota, grosella negra",
     "notas_corazon": "Cactus, orquídea",
@@ -21688,6 +21688,25 @@
         "imagen_url": ""
       }
     ]
+  },
+  {
+    "nombre_completo": "CALVIN KLEIN - CK IN2U Him | EDT",
+    "marca": "CALVIN KLEIN",
+    "notas_salida": "Limón, hojas de tomate",
+    "notas_corazon": "Vaina de cacao",
+    "notas_fondo": "Cedro, almizcle blanco, vetiver",
+    "generada": true,
+    "familia_olfativa": "Aromático, Cítrico, Cacao, Amaderado, Verde, Fresco especiado, Cálido especiado, Almizclado, Atalcado",
+    "momento_dia": "Día / Tarde",
+    "estacion": "Primavera / Verano",
+    "clima": "Cálido / Templado",
+    "ocasion": "Uso diario, oficina, deporte y salidas al aire libre.",
+    "duracion": "Moderada (5h a 7h)",
+    "estela": "Moderada",
+    "proyeccion": "Media",
+    "descripcion": "Un perfume fresco y luminoso, con limón, vaina de cacao y cedro. Deja una estela limpia, fácil de llevar todos los días.",
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "CALVIN KLEIN - CK One Shock | EDT",
@@ -21718,7 +21737,7 @@
     ]
   },
   {
-    "nombre_completo": "CALVIN KLEIN - Eternity Flame Fem | EDP",
+    "nombre_completo": "CALVIN KLEIN - Eternity Flame For Woman | EDP",
     "marca": "CALVIN KLEIN",
     "notas_salida": "mandarina",
     "notas_corazon": "guisante de olor",
@@ -26626,5 +26645,23 @@
         "imagen_url": ""
       }
     ]
+  },
+  {
+    "nombre_completo": "RABANNE - Invictus Elixir | Parfum Elixir",
+    "marca": "RABANNE",
+    "notas_salida": "pomelo, lavanda, notas metalicas, sal",
+    "notas_corazon": "cipres, caviar de vainilla",
+    "notas_fondo": "coco, benjui, cedro, musgo",
+    "generada": true,
+    "familia_olfativa": "Avainillado, Mineral, Amaderado, Coco, Aromático, Lavanda, Salado, Fresco especiado, Ámbar, Dulce",
+    "momento_dia": "Tarde / Noche",
+    "estacion": "Otoño / Invierno",
+    "clima": "Templado / Fresco / Frío",
+    "ocasion": "Salidas nocturnas, citas y ocasiones donde buscás acaparar cumplidos.",
+    "duracion": "Prolongada (7h a 9h)",
+    "estela": "Intensa",
+    "proyeccion": "Alta",
+    "descripcion": "Un perfume dulce y envolvente, con pomelo, cipres y coco. Deja una estela golosa y adictiva que invita a acercarse.",
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
   }
 ]
