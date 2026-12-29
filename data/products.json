@@ -622,7 +622,7 @@
     "p": 137000,
     "c": "arabes",
     "g": "hombre",
-    "st": "low",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2029_feafv8.jpg",
     "nt": "Salida Piña, limón, bergamota, caramelo, pera, pimienta Notas de corazón: Musgo de roble, Maderas, jazmín, lirio, anís Notas de fondo: Ambroxan, ámbar, almizcle blanco, pachulí, vainilla, cuero, cedro",
     "p1": "$137.000"
@@ -1506,7 +1506,7 @@
     "p": 89500,
     "c": "arabes",
     "g": "hombre",
-    "st": "low",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2097_1k447o.jpg",
     "nt": "Salida Pimienta rosa, Azafrán, Toronja Notas de corazón: Tabaco, Cedro, Vainilla Notas de fondo: Incienso, Ámbar, Pachulí, Cachemira",
     "p1": "$89.500"
@@ -3223,13 +3223,13 @@
     "b": "RASASI",
     "n": "RASASI - Hawas Ice | EDP",
     "s": "100ml",
-    "p": 86300,
+    "p": 86000,
     "c": "arabes",
     "g": "hombre",
     "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2229_iatkkb.jpg",
     "nt": "Salida Manzana, limón, bergamota, Anís Notas de corazón: Ciruela, flor de azahar, cardamomo Notas de fondo: Almizcle, ámbar, driftwood, musgo",
-    "p1": "$86.300"
+    "p1": "$86.000"
   },
   {
     "id": 2230,
@@ -4201,7 +4201,7 @@
     "p": 117500,
     "c": "internacional",
     "g": "mujer",
-    "st": "low",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2305_w1zlwq.jpg",
     "nt": "Salida: Notas verdes, fresia, salvia, cítricos, mandarina · Corazón: Clavel, azucena, lirio de los valles, narciso, caléndula, violeta, rosa, jazmín · Fondo: Almizcle, heliotropo, sándalo, ámbar, pachulí",
     "p1": "$117.500"
@@ -4695,7 +4695,7 @@
     "p": 69100,
     "c": "arabes",
     "g": "unisex",
-    "st": "ok",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2345_o33fwu.jpg",
     "nt": "Salida azafrán, grosellas negras, pimienta rosa, cardamomo Notas de corazón: rosa, cacao, vetiver · Fondo Maltol, ámbar, almizcle, pachuli",
     "p1": "$69.100"
@@ -5072,7 +5072,7 @@
     "p": 69000,
     "c": "arabes",
     "g": "hombre",
-    "st": "ok",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2375_vk7fhi.jpg",
     "nt": "Salida Mandarina, bergamota Notas de corazón: Naranja Notas de fondo: Jengibre, ámbar gris",
     "p1": "$69.000"
@@ -9760,7 +9760,7 @@
     "c": "internacional",
     "g": "unisex",
     "st": "out",
-    "i": "https://http2.mlstatic.com/D_Q_NP_637864-MLA111752163757_052026-F.webp",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2768_3wt83n.webp",
     "nt": "Salida: pomelo, lavanda, notas metalicas, sal · Corazón: cipres, caviar de vainilla · Fondo: coco, benjui, cedro, musgo",
     "p1": "$219.000"
   }
