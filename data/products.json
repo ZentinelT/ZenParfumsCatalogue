@@ -583,7 +583,7 @@
     "p": 88400,
     "c": "arabes",
     "g": "mujer",
-    "st": "ok",
+    "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2026_5clq68.jpg",
     "nt": "Salida Lichi, bergamota, pimienta rosa Notas de corazón: Raíz de lirio Notas de fondo: Praliné, sándalo, Ambroxan",
     "p1": "$88.400"
@@ -1286,7 +1286,7 @@
     "c": "arabes",
     "g": "unisex",
     "st": "low",
-    "i": "https://syylbuvjuekkanxynpps.supabase.co/storage/v1/object/public/productos/productos_2080_v43vvt.jpg",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2080_v43vvt.jpg",
     "nt": "Salida: Jengibre, trébol blanco, bergamota · Corazón: Madera de amyris, fresia, madera de cachemira · Fondo: Almizcle, ámbar",
     "p1": "$90.000"
   },
@@ -3006,7 +3006,7 @@
     "c": "arabes",
     "g": "hombre",
     "st": "ok",
-    "i": "https://syylbuvjuekkanxynpps.supabase.co/storage/v1/object/public/productos/productos_2212_o94q1l.jpg",
+    "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2212_o94q1l.jpg",
     "nt": "Salida Bergamota Notas de corazón: Lavanda, pimienta de Sichuan, Anís, nuez moscada Notas de fondo: Ambroxan, vainilla",
     "p1": "$73.000"
   },
@@ -3631,7 +3631,7 @@
     "g": "hombre",
     "st": "low",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_1775049113485_t2a84j.jpg",
-    "nt": "Salida: Cítricos Notas de fondo: Almizcle",
+    "nt": "Cítricos, Almizcle",
     "p1": "$39.300"
   },
   {
@@ -5254,7 +5254,7 @@
     "p": 252000,
     "c": "internacional",
     "g": "hombre",
-    "st": "ok",
+    "st": "out",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2391_30v8cs.jpg",
     "nt": "Salida Bergamota, Pimienta Notas de corazón: Pimienta de Sichuan, Lavanda, Pimienta rosa, Vetiver, Pachulí, Geranio, Elemí Notas de fondo: Ambroxan, Cedro, Ladano",
     "p1": "$252.000"
@@ -8119,7 +8119,7 @@
     "p": 89000,
     "c": "arabes",
     "g": "hombre",
-    "st": "out",
+    "st": "ok",
     "i": "https://rswveinshjizqbjdwnjy.supabase.co/storage/v1/object/public/productos/productos_2639_8ibibs.jpg",
     "nt": "Salida: ciruela mirabel, notas afrutadas Notas de corazón: acorde goloso, castaña, especias Notas de fondo: sandalo, ambar, notas atalcadas, notas balsamicas",
     "p1": "$89.000"
