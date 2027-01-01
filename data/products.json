@@ -42,7 +42,7 @@
     "id": 1985,
     "b": "AFNAN",
     "n": "AFNAN - 9pm Black KIT | EDP | 100ml",
-    "s": "",
+    "s": "100ml",
     "p": 81500,
     "c": "arabes",
     "g": "hombre",
@@ -3572,7 +3572,7 @@
   {
     "id": 2256,
     "b": "SWISS ARABIAN",
-    "n": "SWISS ARABIAN - Body Mist Frosted Vanilla Raspberry 1188",
+    "n": "SWISS ARABIAN - Body Mist Frosted Vanilla Raspberry",
     "s": "236ml",
     "p": 31300,
     "c": "arabes",
@@ -3585,7 +3585,7 @@
   {
     "id": 2257,
     "b": "SWISS ARABIAN",
-    "n": "SWISS ARABIAN - Body Mist Pink Rose Petal 1188",
+    "n": "SWISS ARABIAN - Body Mist Pink Rose Petal",
     "s": "236ml",
     "p": 31300,
     "c": "arabes",
@@ -3598,7 +3598,7 @@
   {
     "id": 2258,
     "b": "SWISS ARABIAN",
-    "n": "SWISS ARABIAN - Body Mist Sweet Sweet Dahlia 1188",
+    "n": "SWISS ARABIAN - Body Mist Sweet Sweet Dahlia",
     "s": "236ml",
     "p": 31300,
     "c": "arabes",
@@ -7370,8 +7370,8 @@
   {
     "id": 2562,
     "b": "ARMAF",
-    "n": "ARMAF - Club De Nuit Intense KIT | EDP",
-    "s": "",
+    "n": "ARMAF - Club De Nuit Intense KIT | EDT",
+    "s": "105ml",
     "p": 104300,
     "c": "arabes",
     "g": "hombre",
