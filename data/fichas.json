@@ -20333,6 +20333,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, cedro y ámbar. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Masculino",
     "inspirado_en": "L'Immensité (Louis Vuitton) — amaderado acuático con ambroxan, jengibre y pomelo",
     "inspirado_en_nombre": "L'Immensité",
     "inspiraciones": [
@@ -20341,8 +20342,7 @@
         "nombre": "L'Immensité",
         "imagen_url": ""
       }
-    ],
-    "genero": "Masculino"
+    ]
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Jean Lowe Matiere | EDP",
@@ -26114,6 +26114,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con bergamota, durazno y caramelo. Deja una estela delicada y versátil para cualquier momento.",
     "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino",
     "inspirado_en": "Documentado como una versión inspirada/asequible de la línea \"Devotion\" de Dolce & Gabbana, replicando el perfil frutal-floral-gourmand (duraznos, magnolia, peonía, caramelo, vainilla) de esa familia.",
     "inspirado_en_nombre": "Dolce & Gabbana - Devotion",
     "inspiraciones": [
@@ -26122,8 +26123,7 @@
         "nombre": "Dolce & Gabbana - Devotion",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "BHARARA - My Devotion Intense | EDP",
@@ -26142,6 +26142,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con bergamota, flores blancas y ambar gris. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino",
     "inspirado_en": "Presentado junto con \"My Devotion\" (Bharara) como par inspirado en la dupla Devotion / Devotion Intense de Dolce & Gabbana (2025), aunque las notas publicadas de Bharara (bergamota, naranja, lavanda, flores blancas, geranio, rosa, ámbar gris, vainilla, almizcle blanco) no calzan nota a nota con las de D&G My Devotion Eau de Parfum Intense (pera, grosella negra, peonía, azahar, vainilla, ambroxán), por lo que se baja la confianza a media.",
     "inspirado_en_nombre": "Dolce & Gabbana - My Devotion Eau de Parfum Intense",
     "inspiraciones": [
@@ -26150,8 +26151,7 @@
         "nombre": "Dolce & Gabbana - My Devotion Eau de Parfum Intense",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "BHARARA - Stronger Together | Parfum",
@@ -26170,6 +26170,7 @@
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con lavanda, canela y vainilla. Deja una estela intensa y con carácter que perdura por horas.",
     "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino",
     "inspirado_en": "Documentado de forma consistente como clon/dupe de Emporio Armani Stronger With You Intensely: mismo acorde cardamomo + pimienta rosa + canela + vainilla/ámbar gourmand, y el propio nombre \"Stronger Together\" es un calco deliberado de \"Stronger With You\".",
     "inspirado_en_nombre": "Emporio Armani - Stronger With You Intensely",
     "inspiraciones": [
@@ -26178,8 +26179,7 @@
         "nombre": "Emporio Armani - Stronger With You Intensely",
         "imagen_url": ""
       }
-    ],
-    "genero": "Masculino"
+    ]
   },
   {
     "nombre_completo": "LATTAFA - Give Me Gourmand Berry On Top | EDP",
@@ -26198,6 +26198,7 @@
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con frutilla, flores blancas y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
     "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino",
     "inspirado_en": "Her Elixir de Parfum (Burberry) — gourmand afrutado con frutilla y crema; también comparado con el aroma comercial Strawberry Pound Cake",
     "inspirado_en_nombre": "Her Elixir de Parfum",
     "inspiraciones": [
@@ -26206,8 +26207,7 @@
         "nombre": "Her Elixir de Parfum",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "BVLGARI - Omnia Coral | EDT",
@@ -26226,6 +26226,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con bergamota, hibisco y almizcle. Deja una estela delicada y versátil para cualquier momento.",
     "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino",
     "inspirado_en": "Composición propia — perfume original de Bvlgari, lanzado en la primavera de 2012 dentro de la línea Omnia, creado por el perfumista Alberto Morillas. Acorde floral frutal veraniego (bergamota, granada, hibisco, almizcle, cedro), bautizado por su tono coral.",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26234,8 +26235,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "AL WATANIAH - Dai'M | EDP",
@@ -26254,6 +26254,7 @@
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con grosellas negras, jazmin y almendra. Deja una estela intensa y con carácter que perdura por horas.",
     "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex",
     "inspirado_en": "Composición propia (sin inspirador documentado). No se encontró ninguna fuente confiable que la vincule a un perfume de diseñador o nicho.",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26262,8 +26263,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Unisex"
+    ]
   },
   {
     "nombre_completo": "AL WATANIAH - Durrat Al Aroos Love | EDP",
@@ -26281,6 +26281,7 @@
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con azafran, almizcle blanco y cardamomo. Deja una estela intensa y con carácter que perdura por horas.",
     "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino",
     "inspirado_en": "Myrrh & Tonka (Jo Malone) — versión 'Love' de Durrat Al Aroos, mismo perfil de notas (azafrán, cardamomo, cipriol / almizcle blanco, vainilla, gaiac, cumarina) y mismo inspirador citado para la línea.",
     "inspirado_en_nombre": "Myrrh & Tonka (Jo Malone)",
     "inspiraciones": [
@@ -26289,8 +26290,7 @@
         "nombre": "Myrrh & Tonka (Jo Malone)",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "FRENCH AVENUE - Tropical Kiss | EDP",
@@ -26309,6 +26309,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con manzanilla, flor de azahar del naranjo y coco. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino",
     "inspirado_en": "Clon/dupe de Soleil de Jeddah - Mango Kiss de Stéphane Humbert Lucas 777 (manzanilla/mango, flor de azahar/ylang-ylang, coco/vainilla/ámbar coinciden).",
     "inspirado_en_nombre": "Stéphane Humbert Lucas 777 Soleil de Jeddah - Mango Kiss",
     "inspiraciones": [
@@ -26317,8 +26318,7 @@
         "nombre": "Stéphane Humbert Lucas 777 Soleil de Jeddah - Mango Kiss",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "ARMAF - The Pride Rouge | EDP",
@@ -26337,6 +26337,7 @@
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con azafran, jazmin y amberwood. Deja una estela intensa y con carácter que perdura por horas.",
     "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino",
     "inspirado_en": "Baccarat Rouge 540 (MFK) — azafrán/jazmín/ámbar de perfil muy citado como inspiración de toda la línea 'The Pride of Armaf Rouge'.",
     "inspirado_en_nombre": "Baccarat Rouge 540 (Maison Francis Kurkdjian)",
     "inspiraciones": [
@@ -26345,8 +26346,7 @@
         "nombre": "Baccarat Rouge 540 (Maison Francis Kurkdjian)",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "ARABIYAT PRESTIGE - Rumiel | EDP",
@@ -26365,6 +26365,7 @@
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con platano, canela y leche. Deja una estela golosa y adictiva que invita a acercarse.",
     "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex",
     "inspirado_en": "Rumiel se ubica en reseñas dentro del \"carril\" inspirado en Jean Paul Gaultier Scandal Pour Homme, replicando el contraste de frescor aromático y dulzura gourmand tipo caramelo/ron del original (notas de plátano, ron, canela, vainilla, pachulí, haba tonka).",
     "inspirado_en_nombre": "Scandal Pour Homme (Jean Paul Gaultier)",
     "inspiraciones": [
@@ -26373,8 +26374,7 @@
         "nombre": "Scandal Pour Homme (Jean Paul Gaultier)",
         "imagen_url": ""
       }
-    ],
-    "genero": "Unisex"
+    ]
   },
   {
     "nombre_completo": "PARIS CORNER - Ophidian Mango Bliss | EDP",
@@ -26393,6 +26393,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con limon, jazmin y notas amaderadas. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex",
     "inspirado_en": "Ophidian Mango Bliss está documentado como clon de Stéphane Humbert Lucas 777 God of Fire (descrito directamente así en Fragrantica, con un score de ~72% de similitud según PickMyClone), vendido como alternativa económica al original de nicho.",
     "inspirado_en_nombre": "God of Fire (Stéphane Humbert Lucas 777)",
     "inspiraciones": [
@@ -26401,8 +26402,7 @@
         "nombre": "God of Fire (Stéphane Humbert Lucas 777)",
         "imagen_url": ""
       }
-    ],
-    "genero": "Unisex"
+    ]
   },
   {
     "nombre_completo": "FRENCH AVENUE - Ravine Ginger | Extrait De Parfum",
@@ -26421,6 +26421,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con jengibre, flor de azahar del naranjo y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex",
     "inspirado_en": "Clon/dupe de Ingenious Ginger de Goldfield & Banks (jengibre, cítricos, flores blancas, maderas/almizcle).",
     "inspirado_en_nombre": "Goldfield & Banks Ingenious Ginger",
     "inspiraciones": [
@@ -26429,8 +26430,7 @@
         "nombre": "Goldfield & Banks Ingenious Ginger",
         "imagen_url": ""
       }
-    ],
-    "genero": "Unisex"
+    ]
   },
   {
     "nombre_completo": "FRENCH AVENUE - Ravine Ice | Extrait De Parfum",
@@ -26449,6 +26449,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con limon, geranio y ambroxan. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex",
     "inspirado_en": "Clon/dupe de Pacific Rock Moss de Goldfield & Banks (limón, salvia, lavanda/sal, musgo/cedro/ambroxan).",
     "inspirado_en_nombre": "Goldfield & Banks Pacific Rock Moss",
     "inspiraciones": [
@@ -26457,8 +26458,7 @@
         "nombre": "Goldfield & Banks Pacific Rock Moss",
         "imagen_url": ""
       }
-    ],
-    "genero": "Unisex"
+    ]
   },
   {
     "nombre_completo": "GUERLAIN - Insolence | EDP",
@@ -26477,6 +26477,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con fresa salvaje, violeta y vainilla. Deja una estela delicada y versátil para cualquier momento.",
     "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino",
     "inspirado_en": "Composición propia — perfume original de Guerlain, lanzado en 2006, creado por el perfumista Maurice Roucel. Acorde floral frutal centrado en violeta e iris, con fresa silvestre, flor de azahar y vainilla de fondo.",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26485,8 +26486,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Leoni Intense | EDP",
@@ -26505,6 +26505,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con lavanda, jazmin y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino",
     "inspirado_en": "Libre Intense (Yves Saint Laurent) — lavanda, azahar y vainilla",
     "inspirado_en_nombre": "Libre Intense",
     "inspiraciones": [
@@ -26513,8 +26514,7 @@
         "nombre": "Libre Intense",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "AL WATANIAH - Durrat al Aroos | EDP",
@@ -26532,6 +26532,7 @@
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con cardamomo, almizcle y azafran. Deja una estela intensa y con carácter que perdura por horas.",
     "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Femenino",
     "inspirado_en": "Myrrh & Tonka (Jo Malone) — citado como el match más cercano; también comparado con Erba Pura (Xerjoff) y Lattafa Ana Abiyedh White. Notas: azafrán, cardamomo, cipriol de salida; almizcle blanco, vainilla, gaiac y cumarina de fondo.",
     "inspirado_en_nombre": "Myrrh & Tonka (Jo Malone)",
     "inspiraciones": [
@@ -26540,8 +26541,7 @@
         "nombre": "Myrrh & Tonka (Jo Malone)",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "AL WATANIAH - Sabah al Ward Garden Of Eden | EDP",
@@ -26560,6 +26560,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume floral y elegante, con flor de loto azul, iris y vainilla. Deja una estela delicada y versátil para cualquier momento.",
     "estilo_descripcion": "Para quienes buscan elegancia floral versátil, fácil de llevar a cualquier lado.",
+    "genero": "Femenino",
     "inspirado_en": "Composición propia (sin inspirador documentado). Es parte de la línea \"Sabah Al Ward\" propia de Al Wataniah; no se halló que esté documentada como clon de un perfume específico.",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26568,8 +26569,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "LATTAFA - Badee Al Oud Amethyst Fusion | EDP",
@@ -26587,6 +26587,7 @@
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con mandarina, ambar y amaretto. Deja una estela intensa y con carácter que perdura por horas.",
     "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex",
     "inspirado_en": "Composición propia (amaretto y ron sobre ámbar, caramelo, pachulí y vainilla, sin oud real pese al nombre); se vende en algunos sitios como comparación a Il Padrino (Sospiro), pero los propios dueños de ambos dicen que no se parecen demasiado",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26595,8 +26596,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Unisex"
+    ]
   },
   {
     "nombre_completo": "ARIANA GRANDE - Cloud | EDP",
@@ -26604,6 +26604,7 @@
     "notas_salida": "lavanda, pera, bergamota",
     "notas_fondo": "crema batida, coco, praline, almizcle, notas amaderadas, orquídea de vainilla",
     "generada": true,
+    "genero": "Femenino",
     "inspirado_en": "Composición propia — perfume original con licencia de Ariana Grande, lanzado en 2018, creado por el perfumista Clément Gavarry. Acorde floral-gourmand (lavanda, pera, crema batida, coco, praliné, almizcle), presentado en el característico frasco celeste con forma de nube.",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26612,8 +26613,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Glacier Le Noir | EDP",
@@ -26632,6 +26632,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con cardamomo, iris y vainilla. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex",
     "inspirado_en": "Le Male Le Parfum (Jean Paul Gaultier) — cardamomo, lavanda, iris y vainilla",
     "inspirado_en_nombre": "Le Male Le Parfum",
     "inspiraciones": [
@@ -26640,8 +26641,7 @@
         "nombre": "Le Male Le Parfum",
         "imagen_url": ""
       }
-    ],
-    "genero": "Unisex"
+    ]
   },
   {
     "nombre_completo": "ARMAF - Spartacus | EDP",
@@ -26660,6 +26660,7 @@
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con cardamomo, canela y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
     "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino",
     "inspirado_en": "Le Male Elixir Absolu (JPG) — citado con 81% de coincidencia DNA, aunque la propia fuente aclara que Spartacus 'no busca ser un clon estricto' y que combina ese acorde con toques de Khamrah (Lattafa) y Azzaro The Most Wanted.",
     "inspirado_en_nombre": "Le Male Elixir Absolu (Jean Paul Gaultier)",
     "inspiraciones": [
@@ -26668,8 +26669,7 @@
         "nombre": "Le Male Elixir Absolu (Jean Paul Gaultier)",
         "imagen_url": ""
       }
-    ],
-    "genero": "Masculino"
+    ]
   },
   {
     "nombre_completo": "JO MILANO PARIS - Game Of Spades Jackpot | Parfum",
@@ -26678,6 +26678,7 @@
     "notas_corazon": "notas dulces",
     "notas_fondo": "vainilla, ambar, almizcle",
     "generada": true,
+    "genero": "Unisex",
     "inspirado_en": "Instant Crush (Mancera) — así se identifica a Game Of Spades Jackpot dentro de la colección de clones de nicho de Jo Milano Paris.",
     "inspirado_en_nombre": "Instant Crush (Mancera)",
     "inspiraciones": [
@@ -26686,8 +26687,7 @@
         "nombre": "Instant Crush (Mancera)",
         "imagen_url": ""
       }
-    ],
-    "genero": "Unisex"
+    ]
   },
   {
     "nombre_completo": "EMPER - Stallion 53 Blue Stallion | EDP",
@@ -26706,6 +26706,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con pera, flor de azahar del naranjo y cedro. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Unisex",
     "inspirado_en": "Blue Talisman (Ex Nihilo) — así se compara la variante 'Blue Stallion' de Stallion 53. (La versión base Stallion 53 se compara más bien con Le Labo Santal 33, pero esta ficha corresponde a la variante Blue.)",
     "inspirado_en_nombre": "Blue Talisman (Ex Nihilo)",
     "inspiraciones": [
@@ -26714,8 +26715,7 @@
         "nombre": "Blue Talisman (Ex Nihilo)",
         "imagen_url": ""
       }
-    ],
-    "genero": "Unisex"
+    ]
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - The Trail | EDP",
@@ -26733,6 +26733,7 @@
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con aceite de cade, incienso y cipres. Deja una estela intensa y con carácter que perdura por horas.",
     "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex",
     "inspirado_en": "A Midnight Stroll (Gucci, colección The Alchemist's Garden) — amaderado ahumado con aceite de cade, incienso y ciprés",
     "inspirado_en_nombre": "A Midnight Stroll",
     "inspiraciones": [
@@ -26741,8 +26742,7 @@
         "nombre": "A Midnight Stroll",
         "imagen_url": ""
       }
-    ],
-    "genero": "Unisex"
+    ]
   },
   {
     "nombre_completo": "GIVENCHY - Pi | EDT",
@@ -26761,6 +26761,7 @@
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con mandarina, geranio y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
     "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino",
     "inspirado_en": "Composición propia — perfume original de Givenchy, lanzado en 1998, creado por el perfumista Alberto Morillas. Acorde oriental amaderado-ambarado (mandarina, aguja de pino, maderas, benjuí), uno de los masculinos de diseñador más reconocibles de los 90.",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26769,8 +26770,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Masculino"
+    ]
   },
   {
     "nombre_completo": "ARMAF - Cool Ace | EDP",
@@ -26788,6 +26788,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume suave y aterciopelado, con bergamota, cedro y limon. Deja una estela prolija y sensual, muy pegada a la piel.",
     "estilo_descripcion": "Para quienes prefieren fragancias prolijas, de piel, suaves y elegantes.",
+    "genero": "Masculino",
     "inspirado_en": "Composición propia (no se encontró ningún dupe o inspirador documentado en fuentes de perfumería o de dupes para este producto).",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26796,8 +26797,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Masculino"
+    ]
   },
   {
     "nombre_completo": "JEAN PAUL GAULTIER - Divine Elixir | Parfum",
@@ -26816,6 +26816,7 @@
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con notas marinas, nardos y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
     "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino",
     "inspirado_en": "Composición propia — perfume original de Jean Paul Gaultier. 'Divine Elixir' es la versión Parfum (mayor concentración) de 'Divine' (EDP, 2023, creado por Quentin Bisch), lanzada aproximadamente en 2025. Acorde floral oriental con toque marino-salado y gourmand (notas marinas, sal, nardos, ylang-ylang, jazmín sambac, vainilla, merengue). ACLARACIÓN: no parece tratarse de una variante de 'La Belle' (perfume distinto de la misma casa, 2019) sino de la línea 'Divine'; sin embargo, en el catálogo fuente las notas de esta ficha (id 2765) son idénticas a las cargadas para 'La Belle' (id 2767), lo que sugiere que hubo un error de carga de datos entre ambas fichas del catálogo, no una relación real entre los dos perfumes.",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26824,8 +26825,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "NINA RICCI - Nina | EDT",
@@ -26844,6 +26844,7 @@
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con limon, peonia y praline. Deja una estela limpia, fácil de llevar todos los días.",
     "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino",
     "inspirado_en": "Composición propia — perfume original de Nina Ricci ('Nina', el famoso frasco con forma de manzana), lanzado en 2006. Acorde floral frutal (limón de Amalfi, lima, manzana, praliné, cedro blanco, almizcle suave). No se pudo confirmar con certeza el nombre del perfumista en las fuentes consultadas.",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26852,8 +26853,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "JEAN PAUL GAULTIER - La Belle | EDP",
@@ -26872,6 +26872,7 @@
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con notas marinas, nardos y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
     "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino",
     "inspirado_en": "Composición propia — perfume original de Jean Paul Gaultier ('La Belle'), lanzado en 2019, creado por el perfumista Quentin Bisch. Familia oriental avainillada (pera, anís/regaliz, vainilla). ACLARACIÓN IMPORTANTE: las notas cargadas en esta ficha del catálogo (marinas, sal, nardos, ylang-ylang, vainilla, merengue) no corresponden al perfil real de 'La Belle' (pera-anís-vainilla), sino que coinciden exactamente con las de 'Divine Elixir' (id 2765) de la misma marca. Esto confirma que se trata de un error de carga de datos en el catálogo fuente (las notas de ambas fichas quedaron duplicadas/cruzadas), y no de que 'La Belle' sea en sí una variante de otro perfume.",
     "inspirado_en_nombre": "Composición propia",
     "inspiraciones": [
@@ -26880,8 +26881,7 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ],
-    "genero": "Femenino"
+    ]
   },
   {
     "nombre_completo": "PACO RABANNE - Invictus Elixir | Parfum Elixir",
