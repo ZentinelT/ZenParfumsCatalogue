@@ -1,4 +1,10 @@
 {
+  "2018": {
+    "confianza": "alta",
+    "fuente": "jomashop/alwataniah.com (listado como unisex)",
+    "g": "unisex",
+    "n": "AL WATANIAH - Watani Intense Gold | EDP"
+  },
   "2020": {
     "confianza": "alta",
     "fuente": "fragrantica.com",
@@ -275,6 +281,12 @@
     "g": "hombre",
     "n": "LATTAFA - His Confession | EDP"
   },
+  "2129": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Khamrah Dukhan — cologne for men 2025)",
+    "g": "hombre",
+    "n": "LATTAFA - Khamrah Dukhan | EDP"
+  },
   "2138": {
     "confianza": "alta",
     "fuente": "fragrantica.com",
@@ -412,6 +424,12 @@
     "fuente": "fragrantica.com",
     "g": "unisex",
     "n": "MAISON ALHAMBRA - Jean Lowe Fraiche | EDP"
+  },
+  "2197": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Jean Lowe Immortal — cologne for men 2023)",
+    "g": "hombre",
+    "n": "MAISON ALHAMBRA - Jean Lowe Inmortel | EDP"
   },
   "2198": {
     "confianza": "alta",
@@ -664,6 +682,12 @@
     "fuente": "amazon.ca / fragmantic.com (Voyager Pour Homme)",
     "g": "hombre",
     "n": "SWISS ARABIAN - Shirley May Voyager 899 | EDT"
+  },
+  "2280": {
+    "confianza": "alta",
+    "fuente": "victoriassecret.com (línea de cuidado corporal femenina)",
+    "g": "mujer",
+    "n": "VICTORIA SECRET - Body Lotion - Coconut Passion | Crema"
   },
   "2284": {
     "confianza": "alta",
@@ -1169,11 +1193,59 @@
     "g": "mujer",
     "n": "ARMANI - My Way | EDP"
   },
+  "2528": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Angham Mist — for women and men)",
+    "g": "unisex",
+    "n": "LATTAFA - Body Splash Angham | Mist"
+  },
   "2529": {
     "confianza": "alta",
     "fuente": "fragrantica.com (Badee Al Oud Noble Blush)",
     "g": "mujer",
     "n": "LATTAFA - Mist Body Splash Badee Al Oud Noble Blush | EDP"
+  },
+  "2530": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Eclaire Mist — for women)",
+    "g": "mujer",
+    "n": "LATTAFA - Body Splash Eclaire | Mist"
+  },
+  "2531": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Fakhar Rose Mist — for women)",
+    "g": "mujer",
+    "n": "LATTAFA - Body Splash Fakhar Rose | Mist"
+  },
+  "2532": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Haya Mist — floral fruity for women)",
+    "g": "mujer",
+    "n": "LATTAFA - Body Splash Haya | Mist"
+  },
+  "2533": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Layaan Mist — floral fruity for women)",
+    "g": "mujer",
+    "n": "LATTAFA - Body Splash Layaan | Mist"
+  },
+  "2534": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Mayar Cherry Intense Mist — for women 2025)",
+    "g": "mujer",
+    "n": "LATTAFA - Body Splash Mayar Cherry Intense | Mist"
+  },
+  "2535": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Mayar Natural Intense Mist — for women 2025)",
+    "g": "mujer",
+    "n": "LATTAFA - Body Splash Mayar Natural Intense | Mist"
+  },
+  "2536": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Yara Tous Mist — for women 2025)",
+    "g": "mujer",
+    "n": "LATTAFA - Body Splash Yara Tous | Mist"
   },
   "2557": {
     "confianza": "media",
@@ -1786,5 +1858,185 @@
     "fuente": "nombre del producto (For Men/For Women/Homme/Femme/etc.)",
     "g": "hombre",
     "n": "ARMAF - Club De Nuit Man | EDT"
+  },
+  "2739": {
+    "confianza": "alta",
+    "fuente": "bharara/Mast Perfume (My Devotion Women EDP)",
+    "g": "mujer",
+    "n": "BHARARA - My Devotion | EDP"
+  },
+  "2740": {
+    "confianza": "alta",
+    "fuente": "bharara/Mast Perfume (Devotion Intense Women EDP)",
+    "g": "mujer",
+    "n": "BHARARA - My Devotion Intense | EDP"
+  },
+  "2741": {
+    "confianza": "alta",
+    "fuente": "bharara/Mast Perfume (Stronger Together for men)",
+    "g": "hombre",
+    "n": "BHARARA - Stronger Together | Parfum"
+  },
+  "2742": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Berry On Top — for women 2025)",
+    "g": "mujer",
+    "n": "LATTAFA - Give Me Gourmand Berry On Top | EDP"
+  },
+  "2743": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Omnia Coral — floral fruity for women 2012)",
+    "g": "mujer",
+    "n": "BVLGARI - Omnia Coral | EDT"
+  },
+  "2744": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Al Daiem — for women and men 2025)",
+    "g": "unisex",
+    "n": "AL WATANIAH - Dai'M | EDP"
+  },
+  "2745": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Durrat Al Aroos Love — for women 2025)",
+    "g": "mujer",
+    "n": "AL WATANIAH - Durrat Al Aroos Love | EDP"
+  },
+  "2746": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Tropical Kiss — for women 2024)",
+    "g": "mujer",
+    "n": "FRENCH AVENUE - Tropical Kiss | EDP"
+  },
+  "2747": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com/armaf.com (The Pride of Armaf Rouge for women)",
+    "g": "mujer",
+    "n": "ARMAF - The Pride Rouge | EDP"
+  },
+  "2748": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Rumiel — for women and men 2025)",
+    "g": "unisex",
+    "n": "ARABIYAT PRESTIGE - Rumiel | EDP"
+  },
+  "2749": {
+    "confianza": "alta",
+    "fuente": "jomashop/pariscorner (Ophidian Mango Bliss unisex)",
+    "g": "unisex",
+    "n": "PARIS CORNER - Ophidian Mango Bliss | EDP"
+  },
+  "2750": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Ravine Ginger — for women and men 2025)",
+    "g": "unisex",
+    "n": "FRENCH AVENUE - Ravine Ginger | Extrait De Parfum"
+  },
+  "2751": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Ravine Ice — extrait unisex 2025)",
+    "g": "unisex",
+    "n": "FRENCH AVENUE - Ravine Ice | Extrait De Parfum"
+  },
+  "2752": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Insolence — for women)",
+    "g": "mujer",
+    "n": "GUERLAIN - Insolence | EDP"
+  },
+  "2753": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Leonie Intense — for women 2022)",
+    "g": "mujer",
+    "n": "MAISON ALHAMBRA - Leoni Intense | EDP"
+  },
+  "2754": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Durrat Al Aroos — oriental for women 2022)",
+    "g": "mujer",
+    "n": "AL WATANIAH - Durrat al Aroos | EDP"
+  },
+  "2755": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Sabah Al Ward Garden of Eden — for women 2026)",
+    "g": "mujer",
+    "n": "AL WATANIAH - Sabah al Ward Garden Of Eden | EDP"
+  },
+  "2756": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Bade'e Al Oud Amethyst Fusion — for women and men 2026)",
+    "g": "unisex",
+    "n": "LATTAFA - Badee Al Oud Amethyst Fusion | EDP"
+  },
+  "2757": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Cloud — floral fruity gourmand for women 2018)",
+    "g": "mujer",
+    "n": "ARIANA GRANDE - Cloud | EDP"
+  },
+  "2758": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Glacier Le Noir — for women and men 2024)",
+    "g": "unisex",
+    "n": "MAISON ALHAMBRA - Glacier Le Noir | EDP"
+  },
+  "2759": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com/armaf.com (Spartacus for men)",
+    "g": "hombre",
+    "n": "ARMAF - Spartacus | EDP"
+  },
+  "2760": {
+    "confianza": "alta",
+    "fuente": "jomashop/fragrancex (Game Of Spades Jackpot unisex)",
+    "g": "unisex",
+    "n": "JO MILANO PARIS - Game Of Spades Jackpot | Parfum"
+  },
+  "2761": {
+    "confianza": "alta",
+    "fuente": "jomashop/emper (Blue Stallion 53 unisex)",
+    "g": "unisex",
+    "n": "EMPER - Stallion 53 Blue Stallion | EDP"
+  },
+  "2762": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (The Trail — for women and men 2022)",
+    "g": "unisex",
+    "n": "MAISON ALHAMBRA - The Trail | EDP"
+  },
+  "2763": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Pi — cologne for men 1998)",
+    "g": "hombre",
+    "n": "GIVENCHY - Pi | EDT"
+  },
+  "2764": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Cool Ace — aromatic for men)",
+    "g": "hombre",
+    "n": "ARMAF - Cool Ace | EDP"
+  },
+  "2765": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Gaultier Divine Elixir — for women 2025)",
+    "g": "mujer",
+    "n": "JEAN PAUL GAULTIER - Divine Elixir | Parfum"
+  },
+  "2766": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Nina Ricci Nina — for women)",
+    "g": "mujer",
+    "n": "NINA RICCI - Nina | EDT"
+  },
+  "2767": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (La Belle — for women 2019)",
+    "g": "mujer",
+    "n": "JEAN PAUL GAULTIER - La Belle | EDP"
+  },
+  "2768": {
+    "confianza": "alta",
+    "fuente": "fragrantica.com (Invictus Elixir — cologne for men 2026)",
+    "g": "hombre",
+    "n": "PACO RABANNE - Invictus Elixir | Parfum Elixir"
   }
 }

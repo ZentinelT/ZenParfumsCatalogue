@@ -759,6 +759,126 @@ for r in registros:
 if genero_manual_aplicados:
     print(f"Géneros aplicados desde genero_manual.json: {genero_manual_aplicados}")
 
+# ---------- 6f2. GÉNERO AUTOMÁTICO PARA PRODUCTOS NUEVOS ----------
+# genero_map() manda "unisex" cuando no sabe, así que un producto nuevo sin ficha
+# entra al catálogo como unisex sin que nada avise: un masculino recién cargado
+# queda mezclado en el filtro de unisex hasta que alguien lo nota de casualidad.
+# Este paso tapa ese agujero en cada corrida del cron, en dos intentos:
+#   a) lee el género del propio nombre ("For Men", "Pour Femme", "Her", etc.);
+#   b) si el nombre no dice nada, lo hereda del perfume base de la misma marca
+#      cuando el producto nuevo es un flanker ("Khamrah Dukhan" <- "Khamrah").
+# Lo que sigue sin resolver queda listado en data/genero_pendiente.json: esa es la
+# cola de trabajo para investigar a mano y cargar en genero_manual.json, que es el
+# que manda siempre. Este paso NUNCA pisa una ficha con género ni un override
+# manual: sólo completa productos que, si no, se irían al default.
+_RE_MUJER = re.compile(
+    r"\b(for\s+women|pour\s+femme|femme|women|woman|for\s+her|her|"
+    r"femenino|feminine|lady|ladies|elle)\b", re.IGNORECASE)
+_RE_HOMBRE = re.compile(
+    r"\b(for\s+men|pour\s+homme|homme|men|man|for\s+him|him|"
+    r"masculino|masculine|uomo|lui)\b", re.IGNORECASE)
+
+def _genero_por_nombre(nombre):
+    """'ARMAF - Club De Nuit Intense Man | EDT' -> 'hombre'. None si el nombre no dice."""
+    corto = nombre_corto(nombre)
+    if _RE_MUJER.search(corto):   # primero mujer: "women"/"woman" nunca matchean \bmen\b
+        return "mujer"
+    if _RE_HOMBRE.search(corto):
+        return "hombre"
+    return None
+
+def _tokens_nombre(nombre):
+    limpio = re.sub(r"[^a-z0-9 ]", " ", nombre_corto(nombre).lower())
+    return limpio.split()
+
+# Qué productos YA tienen un género de fuente confiable (ficha real con género o
+# el archivo manual). Las fichas generadas por ficha_auto no traen género: no cuentan.
+_genero_confiable = {}
+for r in registros:
+    _rid = str(r["id"])
+    _ov = genero_manual.get(_rid)
+    if _ov and _ov.get("g") in GENERO_TXT:
+        _genero_confiable[_rid] = r["g"]
+        continue
+    # ficha propia, o la del perfume que trae el kit (campo fn que dejó el paso 6c)
+    _fi = _fichas_por_nombre_salida.get(r.get("n")) or _fichas_por_nombre_salida.get(r.get("fn"))
+    _g_fi = _genero_de_ficha(_fi.get("genero")) if _fi else None
+    if _g_fi:
+        _genero_confiable[_rid] = _g_fi
+
+# a) el nombre lo dice
+_auto_por_nombre = 0
+for r in registros:
+    _rid = str(r["id"])
+    if _rid in _genero_confiable:
+        continue
+    _g = _genero_por_nombre(r.get("n", ""))
+    if _g:
+        r["g"] = _g
+        _genero_confiable[_rid] = _g
+        _auto_por_nombre += 1
+
+# b) flanker: "<base> <algo>" de la misma marca hereda el género del base
+_bases_genero = []
+for r in registros:
+    _rid = str(r["id"])
+    if _rid not in _genero_confiable:
+        continue
+    _tk = _tokens_nombre(r.get("n", ""))
+    if _tk:
+        _bases_genero.append((r.get("b", ""), _tk, _genero_confiable[_rid]))
+
+_auto_por_flanker = 0
+genero_pendiente = []
+for r in registros:
+    _rid = str(r["id"])
+    if _rid in _genero_confiable:
+        continue
+    _tk = _tokens_nombre(r.get("n", ""))
+    _mejor = None
+    for _marca, _btk, _bg in _bases_genero:
+        if _marca != r.get("b") or len(_btk) >= len(_tk):
+            continue
+        if _tk[:len(_btk)] != _btk:
+            continue
+        if _mejor is None or len(_btk) > len(_mejor[0]):
+            _mejor = (_btk, _bg)
+    if _mejor:
+        r["g"] = _mejor[1]
+        _auto_por_flanker += 1
+        # Heredar es mejor que el default, pero se equivoca: "Khamrah Dukhan" hereda
+        # el unisex de "Khamrah" y en realidad Fragrantica lo lista masculino. Por eso
+        # el flanker igual queda en la cola marcado "a confirmar": si saliera de la
+        # lista, el error quedaría silencioso y nadie volvería a mirarlo nunca.
+        _origen, _g_sug = "heredado_del_base", _mejor[1]
+    else:
+        _origen, _g_sug = "sin_datos", None
+    genero_pendiente.append({"id": r["id"], "n": r.get("n", ""), "b": r.get("b", ""),
+                             "origen": _origen, "g_sugerido": _g_sug,
+                             "g_en_catalogo": r.get("g")})
+
+if _auto_por_nombre or _auto_por_flanker:
+    print(f"Géneros deducidos automáticamente: {_auto_por_nombre} por nombre, "
+          f"{_auto_por_flanker} heredados del perfume base")
+
+genero_pendiente.sort(key=lambda x: x["id"])
+with open("data/genero_pendiente.json", "w", encoding="utf-8") as _gp:
+    json.dump(genero_pendiente, _gp, ensure_ascii=False, indent=2)
+    _gp.write("\n")
+if genero_pendiente:
+    _sin = [p for p in genero_pendiente if p["origen"] == "sin_datos"]
+    print(f"⚠️  GÉNERO A REVISAR: {len(genero_pendiente)} producto(s) "
+          f"({len(_sin)} sin ningún dato, {len(genero_pendiente) - len(_sin)} heredados "
+          f"a confirmar). Están en data/genero_pendiente.json — investigar en la web "
+          f"y cargar en data/genero_manual.json, que es el que manda:")
+    for _p in genero_pendiente[:20]:
+        _nota = "sin datos" if _p["origen"] == "sin_datos" else f"heredado: {_p['g_sugerido']}"
+        print(f"    {_p['id']}  {_p['n']}  [{_nota}, hoy va como {_p['g_en_catalogo']}]")
+    if len(genero_pendiente) > 20:
+        print(f"    ... y {len(genero_pendiente) - 20} más en el archivo")
+else:
+    print("Géneros: todos los productos tienen género de fuente confiable.")
+
 # ---------- 6g. "INSPIRADO EN" INVESTIGADO A MANO (fuente de verdad permanente) ----------
 # Las fichas generadas automáticamente (ficha_auto, sin ficha real de Belle) no traen
 # "inspirado en" porque no hay forma de deducirlo de notas/acordes: hace falta saber

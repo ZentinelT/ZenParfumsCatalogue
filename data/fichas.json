@@ -18428,7 +18428,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con limón, rosa y miel. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMAF - Club De Nuit Bling | EDP",
@@ -19712,7 +19713,8 @@
     "estela": "Intensa",
     "proyeccion": "Muy alta",
     "descripcion": "Un perfume cálido y amaderado, con pimienta, incienso y praline. Deja una estela intensa y con carácter que perdura por horas.",
-    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella."
+    "estilo_descripcion": "Diseñado para una presencia fuerte y de carácter, con estela que deja huella.",
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LATTAFA - Musamam | EDP",
@@ -20339,7 +20341,8 @@
         "nombre": "L'Immensité",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Jean Lowe Matiere | EDP",
@@ -21515,7 +21518,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con coco, lirio de los valles y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ZIMAYA - Fatima | Extrait De Parfum",
@@ -23435,7 +23439,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pimienta rosa, lavanda y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "LATTAFA - Body Splash Badee Al Oud Noble Blush | Mist",
@@ -23481,7 +23486,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con caramelo, miel y vainilla. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Body Splash Fakhar Rose | Mist",
@@ -23499,7 +23505,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con pimienta rosa, guayaba y palo santo. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Body Splash Haya | Mist",
@@ -23517,7 +23524,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con champaña, vainilla y ambar. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Body Splash Layaan | Mist",
@@ -23535,7 +23543,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con naranja, lirio de los valles y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Body Splash Mayar Cherry Intense | Mist",
@@ -23553,7 +23562,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con fresa, cacao y ambar. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Body Splash Mayar Natural Intense | Mist",
@@ -23571,7 +23581,8 @@
     "estela": "Moderada",
     "proyeccion": "Media",
     "descripcion": "Un perfume fresco y luminoso, con mandarina verde, nenufar y almizcle. Deja una estela limpia, fácil de llevar todos los días.",
-    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días."
+    "estilo_descripcion": "Pensado para quienes buscan frescura limpia y versátil para todos los días.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Body Splash Yara Tous | Mist",
@@ -23589,7 +23600,8 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con mango, heliotropo y cachemira. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMANI - Acqua Di Gio | EDT",
@@ -26110,7 +26122,8 @@
         "nombre": "Dolce & Gabbana - Devotion",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "BHARARA - My Devotion Intense | EDP",
@@ -26137,7 +26150,8 @@
         "nombre": "Dolce & Gabbana - My Devotion Eau de Parfum Intense",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "BHARARA - Stronger Together | Parfum",
@@ -26164,7 +26178,8 @@
         "nombre": "Emporio Armani - Stronger With You Intensely",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "LATTAFA - Give Me Gourmand Berry On Top | EDP",
@@ -26191,7 +26206,8 @@
         "nombre": "Her Elixir de Parfum",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "BVLGARI - Omnia Coral | EDT",
@@ -26218,7 +26234,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "AL WATANIAH - Dai'M | EDP",
@@ -26245,7 +26262,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "AL WATANIAH - Durrat Al Aroos Love | EDP",
@@ -26271,7 +26289,8 @@
         "nombre": "Myrrh & Tonka (Jo Malone)",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Tropical Kiss | EDP",
@@ -26298,7 +26317,8 @@
         "nombre": "Stéphane Humbert Lucas 777 Soleil de Jeddah - Mango Kiss",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARMAF - The Pride Rouge | EDP",
@@ -26325,7 +26345,8 @@
         "nombre": "Baccarat Rouge 540 (Maison Francis Kurkdjian)",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "ARABIYAT PRESTIGE - Rumiel | EDP",
@@ -26352,7 +26373,8 @@
         "nombre": "Scandal Pour Homme (Jean Paul Gaultier)",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "PARIS CORNER - Ophidian Mango Bliss | EDP",
@@ -26379,7 +26401,8 @@
         "nombre": "God of Fire (Stéphane Humbert Lucas 777)",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Ravine Ginger | Extrait De Parfum",
@@ -26406,7 +26429,8 @@
         "nombre": "Goldfield & Banks Ingenious Ginger",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "FRENCH AVENUE - Ravine Ice | Extrait De Parfum",
@@ -26433,7 +26457,8 @@
         "nombre": "Goldfield & Banks Pacific Rock Moss",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "GUERLAIN - Insolence | EDP",
@@ -26460,7 +26485,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Leoni Intense | EDP",
@@ -26487,7 +26513,8 @@
         "nombre": "Libre Intense",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "AL WATANIAH - Durrat al Aroos | EDP",
@@ -26513,7 +26540,8 @@
         "nombre": "Myrrh & Tonka (Jo Malone)",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "AL WATANIAH - Sabah al Ward Garden Of Eden | EDP",
@@ -26540,7 +26568,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "LATTAFA - Badee Al Oud Amethyst Fusion | EDP",
@@ -26566,7 +26595,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARIANA GRANDE - Cloud | EDP",
@@ -26582,7 +26612,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - Glacier Le Noir | EDP",
@@ -26609,7 +26640,8 @@
         "nombre": "Le Male Le Parfum",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "ARMAF - Spartacus | EDP",
@@ -26636,7 +26668,8 @@
         "nombre": "Le Male Elixir Absolu (Jean Paul Gaultier)",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "JO MILANO PARIS - Game Of Spades Jackpot | Parfum",
@@ -26653,7 +26686,8 @@
         "nombre": "Instant Crush (Mancera)",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "EMPER - Stallion 53 Blue Stallion | EDP",
@@ -26680,7 +26714,8 @@
         "nombre": "Blue Talisman (Ex Nihilo)",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "MAISON ALHAMBRA - The Trail | EDP",
@@ -26706,7 +26741,8 @@
         "nombre": "A Midnight Stroll",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Unisex"
   },
   {
     "nombre_completo": "GIVENCHY - Pi | EDT",
@@ -26733,7 +26769,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "ARMAF - Cool Ace | EDP",
@@ -26759,7 +26796,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Masculino"
   },
   {
     "nombre_completo": "JEAN PAUL GAULTIER - Divine Elixir | Parfum",
@@ -26786,7 +26824,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "NINA RICCI - Nina | EDT",
@@ -26813,7 +26852,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "JEAN PAUL GAULTIER - La Belle | EDP",
@@ -26840,7 +26880,8 @@
         "nombre": "Composición propia",
         "imagen_url": ""
       }
-    ]
+    ],
+    "genero": "Femenino"
   },
   {
     "nombre_completo": "PACO RABANNE - Invictus Elixir | Parfum Elixir",
@@ -26858,6 +26899,7 @@
     "estela": "Intensa",
     "proyeccion": "Alta",
     "descripcion": "Un perfume dulce y envolvente, con pomelo, cipres y coco. Deja una estela golosa y adictiva que invita a acercarse.",
-    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas."
+    "estilo_descripcion": "Para quienes disfrutan de fragancias dulces, envolventes y adictivas.",
+    "genero": "Masculino"
   }
 ]
